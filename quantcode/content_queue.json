@@ -4176,12 +4176,15 @@
       "id": "post-fehler",
       "order": 304,
       "type": "image",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-22/post_fehler.png"
       ],
       "caption": "5 Fehler, die Einsteiger oft machen - und wie du sie vermeidest.\n\nSpeichern fuer spaeter, teilen mit jemandem, der gerade startet.\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#anfaengerfehler #aktien #boerse #investieren #finanzbildung #sparplan #quantcodeai",
-      "not_before": "2026-11-29T09:45:00Z"
+      "not_before": "2026-11-29T09:45:00Z",
+      "posted_at": "2026-11-29T10:43:40+00:00",
+      "media_id": "17899285638427602",
+      "permalink": "https://www.instagram.com/p/DgUpIfVlvnI/"
     },
     {
       "id": "post-kerzen",
