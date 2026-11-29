@@ -3916,12 +3916,15 @@
       "id": "story-quiz-anleihe-frage",
       "order": 286,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-18/quiz_anleihe_frage.png"
       ],
       "caption": "",
-      "not_before": "2026-11-29T15:15:00Z"
+      "not_before": "2026-11-29T15:15:00Z",
+      "posted_at": "2026-11-29T15:16:07+00:00",
+      "media_id": "18004214576811105",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4041172818163146736"
     },
     {
       "id": "story-quiz-anleihe-loesung",
