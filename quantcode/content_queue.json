@@ -5149,6 +5149,54 @@
       "posted_at": "2026-11-29T18:16:24+00:00",
       "media_id": "18498142900110839",
       "permalink": "https://www.instagram.com/stories/quantcode_ai/4041263544212747362"
+    },
+    {
+      "id": "story-ticker-ma-2026-11-30",
+      "order": 373,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-11-30/ma_2026-11-30.png"
+      ],
+      "caption": "",
+      "not_before": "2026-11-30T07:12:51Z",
+      "valid_until": "2026-11-30T21:00:00Z"
+    },
+    {
+      "id": "story-ticker-wmt-2026-11-30",
+      "order": 374,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-11-30/wmt_2026-11-30.png"
+      ],
+      "caption": "",
+      "not_before": "2026-11-30T07:12:51Z",
+      "valid_until": "2026-11-30T21:00:00Z"
+    },
+    {
+      "id": "story-ticker-hd-2026-11-30",
+      "order": 375,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-11-30/hd_2026-11-30.png"
+      ],
+      "caption": "",
+      "not_before": "2026-11-30T07:12:51Z",
+      "valid_until": "2026-11-30T21:00:00Z"
+    },
+    {
+      "id": "story-ticker-mcd-2026-11-30",
+      "order": 376,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-11-30/mcd_2026-11-30.png"
+      ],
+      "caption": "",
+      "not_before": "2026-11-30T07:12:51Z",
+      "valid_until": "2026-11-30T21:00:00Z"
     }
   ]
 }
