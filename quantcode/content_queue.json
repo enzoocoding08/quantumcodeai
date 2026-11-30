@@ -5313,6 +5313,23 @@
       "posted_at": "2026-11-30T18:18:27+00:00",
       "media_id": "18106819034561784",
       "permalink": "https://www.instagram.com/stories/quantcode_ai/4041989359359581083"
+    },
+    {
+      "id": "carousel-quiz-basics-1130",
+      "order": 385,
+      "type": "carousel",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/quizcar-2026-11-30/slide1.png",
+        "docs/content/queue/quizcar-2026-11-30/slide2.png",
+        "docs/content/queue/quizcar-2026-11-30/slide3.png",
+        "docs/content/queue/quizcar-2026-11-30/slide4.png",
+        "docs/content/queue/quizcar-2026-11-30/slide5.png",
+        "docs/content/queue/quizcar-2026-11-30/slide6.png",
+        "docs/content/queue/quizcar-2026-11-30/slide7.png"
+      ],
+      "caption": "Quiz: Wie fit bist du bei Boersen-Basics? 5 Fragen, Loesung auf der letzten Folie.\n\nSchreib dein Ergebnis in die Kommentare, speichern und teilen mit jemandem, der es auch wissen sollte.\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#quiz #boersenwissen #aktien #etf #finanzbildung #investieren #quantcodeai",
+      "not_before": "2026-11-30T19:51:32Z"
     }
   ]
 }
