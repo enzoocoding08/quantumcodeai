@@ -4210,12 +4210,15 @@
       "id": "post-checkliste",
       "order": 306,
       "type": "image",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-22/post_checkliste.png"
       ],
       "caption": "5 Fragen, die du dir vor dem ersten Kauf stellen solltest.\n\nSpeichern fuer spaeter, teilen mit jemandem, der gerade startet.\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#checkliste #investieren #aktien #etf #finanzbildung #anfaenger #quantcodeai",
-      "not_before": "2026-12-01T09:45:00Z"
+      "not_before": "2026-12-01T09:45:00Z",
+      "posted_at": "2026-12-01T10:44:08+00:00",
+      "media_id": "18120264232815621",
+      "permalink": "https://www.instagram.com/p/DgZyxnQnMkV/"
     },
     {
       "id": "post-unterschied",
