@@ -4224,12 +4224,15 @@
       "id": "post-unterschied",
       "order": 307,
       "type": "image",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-22/post_unterschied.png"
       ],
       "caption": "Aktie, ETF, Anleihe, Fonds: Was ist eigentlich der Unterschied?\n\nSpeichern fuer spaeter, teilen mit jemandem, der gerade startet.\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#etf #aktien #anleihe #fonds #finanzbildung #boerse #quantcodeai",
-      "not_before": "2026-12-02T09:45:00Z"
+      "not_before": "2026-12-02T09:45:00Z",
+      "posted_at": "2026-12-02T10:44:01+00:00",
+      "media_id": "18037308704856634",
+      "permalink": "https://www.instagram.com/p/DgcXjwnFQLx/"
     },
     {
       "id": "story-lexikon-inflation",
