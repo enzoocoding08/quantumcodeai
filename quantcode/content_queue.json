@@ -5508,6 +5508,18 @@
       "posted_at": "2026-12-02T07:21:04+00:00",
       "media_id": "17991846725878213",
       "permalink": "https://www.instagram.com/stories/quantcode_ai/4043108026986906563"
+    },
+    {
+      "id": "story-trading-update-2026-12-02",
+      "order": 397,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-02/quantcode-ai-trading-update-2026-12-02.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-02T18:11:32Z",
+      "valid_until": "2026-12-02T23:00:00Z"
     }
   ]
 }
