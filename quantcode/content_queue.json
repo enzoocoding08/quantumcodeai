@@ -5586,6 +5586,72 @@
       "posted_at": "2026-12-03T07:17:32+00:00",
       "media_id": "18134067865879657",
       "permalink": "https://www.instagram.com/stories/quantcode_ai/4043831037452993380"
+    },
+    {
+      "id": "post-magisches-dreieck",
+      "order": 402,
+      "type": "image",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-03/post_dreieck.png"
+      ],
+      "caption": "Rendite, Sicherheit, Liquidität: Warum du alles gleichzeitig kaum bekommst. Das magische Dreieck der Geldanlage in drei Punkten.\n\nSpeichern für später und teilen mit jemandem, der gerade überlegt, wo sein Geld hin soll.\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#geldanlage #rendite #risiko #finanzbildung #investieren #quantcodeai",
+      "not_before": "2026-12-07T09:45:00Z"
+    },
+    {
+      "id": "post-aktiv-passiv",
+      "order": 403,
+      "type": "image",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-03/post_aktivpassiv.png"
+      ],
+      "caption": "Aktiv oder passiv investieren? Zwei Wege im Vergleich, und warum die Kosten dabei eine Rolle spielen.\n\nSpeichern für später und senden an jemanden, der ETFs und Fonds noch verwechselt.\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#etf #aktien #fonds #finanzbildung #investieren #quantcodeai",
+      "not_before": "2026-12-08T09:45:00Z"
+    },
+    {
+      "id": "story-lexikon-klumpenrisiko",
+      "order": 404,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-03/lexikon_klumpenrisiko.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-09T12:05:00Z"
+    },
+    {
+      "id": "story-quiz-klumpen-frage",
+      "order": 405,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-03/quiz_klumpen_frage.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-09T15:15:00Z"
+    },
+    {
+      "id": "story-quiz-klumpen-loesung",
+      "order": 406,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-03/quiz_klumpen_loesung.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-09T18:20:00Z"
+    },
+    {
+      "id": "story-lexikon-fomo",
+      "order": 407,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-03/lexikon_fomo.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-10T12:05:00Z"
     }
   ]
 }
