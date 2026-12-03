@@ -5655,6 +5655,18 @@
       ],
       "caption": "",
       "not_before": "2026-12-10T12:05:00Z"
+    },
+    {
+      "id": "story-trading-update-2026-12-03",
+      "order": 408,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-03/quantcode-ai-trading-update-2026-12-03.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-03T18:11:10Z",
+      "valid_until": "2026-12-03T23:00:00Z"
     }
   ]
 }
