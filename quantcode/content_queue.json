@@ -4936,12 +4936,15 @@
       "id": "post-zinseszins",
       "order": 356,
       "type": "image",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-27/post_zinseszins.png"
       ],
       "caption": "1.000 Euro, 5 Prozent pro Jahr: Was Zeit daraus macht. Beispielrechnung mit erfundenen Zahlen, kein Versprechen.\n\nSpeichern fuer spaeter, teilen mit jemandem, der noch zoegert anzufangen.\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#zinseszins #investieren #finanzbildung #sparplan #boerse #quantcodeai",
-      "not_before": "2026-12-03T09:45:00Z"
+      "not_before": "2026-12-03T09:45:00Z",
+      "posted_at": "2026-12-03T10:43:51+00:00",
+      "media_id": "18182150185389366",
+      "permalink": "https://www.instagram.com/p/Dge8VYmlSNR/"
     },
     {
       "id": "post-kuerzel",
