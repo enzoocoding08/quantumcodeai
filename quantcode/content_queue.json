@@ -4294,12 +4294,15 @@
       "id": "story-quiz-verlust-loesung",
       "order": 312,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-22/quiz_verlust_loesung.png"
       ],
       "caption": "",
-      "not_before": "2026-12-03T18:20:00Z"
+      "not_before": "2026-12-03T18:20:00Z",
+      "posted_at": "2026-12-03T18:24:19+00:00",
+      "media_id": "18156672316536471",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4044166634671500843"
     },
     {
       "id": "story-trading-update-2026-11-21",
