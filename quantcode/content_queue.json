@@ -4280,12 +4280,15 @@
       "id": "story-quiz-verlust-frage",
       "order": 311,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-22/quiz_verlust_frage.png"
       ],
       "caption": "",
-      "not_before": "2026-12-03T15:15:00Z"
+      "not_before": "2026-12-03T15:15:00Z",
+      "posted_at": "2026-12-03T15:21:42+00:00",
+      "media_id": "18083147657413981",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4044074729770156095"
     },
     {
       "id": "story-quiz-verlust-loesung",
