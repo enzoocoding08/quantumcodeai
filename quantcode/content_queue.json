@@ -5523,6 +5523,54 @@
       "posted_at": "2026-12-02T18:22:05+00:00",
       "media_id": "18192611014424495",
       "permalink": "https://www.instagram.com/stories/quantcode_ai/4043440729984640424"
+    },
+    {
+      "id": "story-ticker-aapl-2026-12-03",
+      "order": 398,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-03/aapl_2026-12-03.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-03T07:12:13Z",
+      "valid_until": "2026-12-03T21:00:00Z"
+    },
+    {
+      "id": "story-ticker-msft-2026-12-03",
+      "order": 399,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-03/msft_2026-12-03.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-03T07:12:13Z",
+      "valid_until": "2026-12-03T21:00:00Z"
+    },
+    {
+      "id": "story-ticker-nvda-2026-12-03",
+      "order": 400,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-03/nvda_2026-12-03.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-03T07:12:13Z",
+      "valid_until": "2026-12-03T21:00:00Z"
+    },
+    {
+      "id": "story-ticker-googl-2026-12-03",
+      "order": 401,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-03/googl_2026-12-03.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-03T07:12:13Z",
+      "valid_until": "2026-12-03T21:00:00Z"
     }
   ]
 }
