@@ -5026,12 +5026,15 @@
       "id": "story-quiz-zinseszins-loesung",
       "order": 362,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-27/quiz_zins_loesung.png"
       ],
       "caption": "",
-      "not_before": "2026-12-04T18:20:00Z"
+      "not_before": "2026-12-04T18:20:00Z",
+      "posted_at": "2026-12-04T18:30:03+00:00",
+      "media_id": "17954238327350798",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4044894304891869523"
     },
     {
       "id": "story-ticker-nflx-2026-11-28",
