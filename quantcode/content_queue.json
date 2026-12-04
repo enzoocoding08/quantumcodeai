@@ -4956,12 +4956,15 @@
       "id": "post-kuerzel",
       "order": 357,
       "type": "image",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-27/post_kuerzel.png"
       ],
       "caption": "ISIN, WKN, TER, p. a.: 4 Kuerzel, die du vor dem ersten Kauf kennen solltest.\n\nSpeichern fuer spaeter, teilen mit jemandem, der gerade startet.\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#isin #wkn #ter #aktien #etf #finanzbildung #quantcodeai",
-      "not_before": "2026-12-04T09:45:00Z"
+      "not_before": "2026-12-04T09:45:00Z",
+      "posted_at": "2026-12-04T10:44:04+00:00",
+      "media_id": "17957290392337816",
+      "permalink": "https://www.instagram.com/p/DghhJ9qlUY9/"
     },
     {
       "id": "story-lexikon-isin",
