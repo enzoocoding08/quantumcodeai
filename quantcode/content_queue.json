@@ -5012,12 +5012,15 @@
       "id": "story-quiz-zinseszins-frage",
       "order": 361,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-27/quiz_zins_frage.png"
       ],
       "caption": "",
-      "not_before": "2026-12-04T15:15:00Z"
+      "not_before": "2026-12-04T15:15:00Z",
+      "posted_at": "2026-12-04T15:20:50+00:00",
+      "media_id": "18116097503126804",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4044799073446131831"
     },
     {
       "id": "story-quiz-zinseszins-loesung",
