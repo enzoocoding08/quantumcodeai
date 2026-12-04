@@ -5678,49 +5678,63 @@
       "id": "story-ticker-amzn-2026-12-04",
       "order": 409,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-04/amzn_2026-12-04.png"
       ],
       "caption": "",
       "not_before": "2026-12-04T07:11:27Z",
-      "valid_until": "2026-12-04T21:00:00Z"
+      "valid_until": "2026-12-04T21:00:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media_publish: {'message': 'Media ID is not available', 'type': 'OAuthException', 'code': 9007, 'error_subcode': 2207027, 'is_transient': False, 'error_user_title': 'Cannot Publish', 'error_user_msg': 'The media is not ready for publishing, please wait for a mo",
+      "posted_at": "2026-12-04T07:18:28+00:00",
+      "media_id": "18177199690459037",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4044556289447444897"
     },
     {
       "id": "story-ticker-meta-2026-12-04",
       "order": 410,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-04/meta_2026-12-04.png"
       ],
       "caption": "",
       "not_before": "2026-12-04T07:11:27Z",
-      "valid_until": "2026-12-04T21:00:00Z"
+      "valid_until": "2026-12-04T21:00:00Z",
+      "posted_at": "2026-12-04T07:17:29+00:00",
+      "media_id": "18106980443348279",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4044555794309810114"
     },
     {
       "id": "story-ticker-tsla-2026-12-04",
       "order": 411,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-04/tsla_2026-12-04.png"
       ],
       "caption": "",
       "not_before": "2026-12-04T07:11:27Z",
-      "valid_until": "2026-12-04T21:00:00Z"
+      "valid_until": "2026-12-04T21:00:00Z",
+      "posted_at": "2026-12-04T07:17:39+00:00",
+      "media_id": "18109700528206846",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4044555875436026631"
     },
     {
       "id": "story-ticker-adbe-2026-12-04",
       "order": 412,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-04/adbe_2026-12-04.png"
       ],
       "caption": "",
       "not_before": "2026-12-04T07:11:27Z",
-      "valid_until": "2026-12-04T21:00:00Z"
+      "valid_until": "2026-12-04T21:00:00Z",
+      "posted_at": "2026-12-04T07:18:12+00:00",
+      "media_id": "17970595332215875",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4044556154893864151"
     }
   ]
 }
