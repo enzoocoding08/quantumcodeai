@@ -5759,6 +5759,54 @@
       "posted_at": "2026-12-04T18:39:59+00:00",
       "media_id": "18378832594209101",
       "permalink": "https://www.instagram.com/stories/quantcode_ai/4044899310013576644"
+    },
+    {
+      "id": "story-ticker-nflx-2026-12-05",
+      "order": 414,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-05/nflx_2026-12-05.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-05T07:11:18Z",
+      "valid_until": "2026-12-05T21:00:00Z"
+    },
+    {
+      "id": "story-ticker-dis-2026-12-05",
+      "order": 415,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-05/dis_2026-12-05.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-05T07:11:18Z",
+      "valid_until": "2026-12-05T21:00:00Z"
+    },
+    {
+      "id": "story-ticker-crm-2026-12-05",
+      "order": 416,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-05/crm_2026-12-05.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-05T07:11:18Z",
+      "valid_until": "2026-12-05T21:00:00Z"
+    },
+    {
+      "id": "story-ticker-lly-2026-12-05",
+      "order": 417,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-05/lly_2026-12-05.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-05T07:11:18Z",
+      "valid_until": "2026-12-05T21:00:00Z"
     }
   ]
 }
