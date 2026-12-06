@@ -5314,12 +5314,15 @@
       "id": "story-quiz-realzins-frage",
       "order": 382,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-30/quiz_realzins_frage.png"
       ],
       "caption": "",
-      "not_before": "2026-12-06T15:15:00Z"
+      "not_before": "2026-12-06T15:15:00Z",
+      "posted_at": "2026-12-06T15:21:05+00:00",
+      "media_id": "17884632915548144",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4046248738674881959"
     },
     {
       "id": "story-quiz-realzins-loesung",
