@@ -5278,12 +5278,15 @@
       "id": "story-lexikon-eps",
       "order": 379,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-30/lexikon_eps.png"
       ],
       "caption": "",
-      "not_before": "2026-12-06T12:05:00Z"
+      "not_before": "2026-12-06T12:05:00Z",
+      "posted_at": "2026-12-06T15:03:28+00:00",
+      "media_id": "18125160823944603",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4046239861866150428"
     },
     {
       "id": "story-lexikon-kgv",
