@@ -6056,6 +6056,17 @@
       "posted_at": "2026-12-07T00:15:18+00:00",
       "media_id": "17895420510458037",
       "permalink": "https://www.instagram.com/stories/quantcode_ai/4046517631645042968"
+    },
+    {
+      "id": "post-kurssturz-3fragen",
+      "order": 434,
+      "type": "image",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-07/post_panik.png"
+      ],
+      "caption": "Kurs bricht ein: 3 Fragen, die du dir stellen kannst, bevor du etwas tust. Warum fällt der Kurs, wann brauchst du das Geld und was war dein Plan?\n\nSpeichern für später und senden an jemanden, der bei roten Kursen nervös wird.\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#kurssturz #boerse #geldanlage #finanzbildung #investieren #quantcodeai",
+      "not_before": "2026-12-07T00:59:55Z"
     }
   ]
 }
