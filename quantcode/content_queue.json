@@ -5306,12 +5306,15 @@
       "id": "story-lexikon-realzins",
       "order": 381,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-30/lexikon_realzins.png"
       ],
       "caption": "",
-      "not_before": "2026-12-07T23:41:31Z"
+      "not_before": "2026-12-07T23:41:31Z",
+      "posted_at": "2026-12-07T23:46:18+00:00",
+      "media_id": "17957828124341117",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4047227805712613883"
     },
     {
       "id": "story-quiz-realzins-frage",
@@ -5638,12 +5641,15 @@
       "id": "post-aktiv-passiv",
       "order": 403,
       "type": "image",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-03/post_aktivpassiv.png"
       ],
       "caption": "Aktiv oder passiv investieren? Zwei Wege im Vergleich, und warum die Kosten dabei eine Rolle spielen.\n\nSpeichern für später und senden an jemanden, der ETFs und Fonds noch verwechselt.\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#etf #aktien #fonds #finanzbildung #investieren #quantcodeai",
-      "not_before": "2026-12-07T23:41:31Z"
+      "not_before": "2026-12-07T23:41:31Z",
+      "posted_at": "2026-12-07T23:46:31+00:00",
+      "media_id": "17990788527085559",
+      "permalink": "https://www.instagram.com/p/DgqpFM9FUl0/"
     },
     {
       "id": "story-lexikon-klumpenrisiko",
@@ -6090,49 +6096,61 @@
       "id": "story-ticker-nke-2026-12-08",
       "order": 436,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-08/nke_2026-12-08.png"
       ],
       "caption": "",
       "not_before": "2026-12-07T23:41:31Z",
-      "valid_until": "2026-12-08T21:00:00Z"
+      "valid_until": "2026-12-08T21:00:00Z",
+      "posted_at": "2026-12-07T23:46:42+00:00",
+      "media_id": "18514453879103595",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4047228001519811136"
     },
     {
       "id": "story-ticker-sbux-2026-12-08",
       "order": 437,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-08/sbux_2026-12-08.png"
       ],
       "caption": "",
       "not_before": "2026-12-07T23:41:31Z",
-      "valid_until": "2026-12-08T21:00:00Z"
+      "valid_until": "2026-12-08T21:00:00Z",
+      "posted_at": "2026-12-07T23:47:19+00:00",
+      "media_id": "18119510771135317",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4047228305321601618"
     },
     {
       "id": "story-ticker-xom-2026-12-08",
       "order": 438,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-08/xom_2026-12-08.png"
       ],
       "caption": "",
       "not_before": "2026-12-07T23:41:31Z",
-      "valid_until": "2026-12-08T21:00:00Z"
+      "valid_until": "2026-12-08T21:00:00Z",
+      "posted_at": "2026-12-07T23:47:30+00:00",
+      "media_id": "18428816830152688",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4047228406413106085"
     },
     {
       "id": "story-ticker-cvx-2026-12-08",
       "order": 439,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-08/cvx_2026-12-08.png"
       ],
       "caption": "",
       "not_before": "2026-12-07T23:41:31Z",
-      "valid_until": "2026-12-08T21:00:00Z"
+      "valid_until": "2026-12-08T21:00:00Z",
+      "posted_at": "2026-12-07T23:47:41+00:00",
+      "media_id": "17912394417329559",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4047228497521468013"
     }
   ]
 }
