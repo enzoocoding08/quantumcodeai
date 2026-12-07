@@ -5292,12 +5292,15 @@
       "id": "story-lexikon-kgv",
       "order": 380,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-11-30/lexikon_kgv.png"
       ],
       "caption": "",
-      "not_before": "2026-12-07T00:10:00Z"
+      "not_before": "2026-12-07T00:10:00Z",
+      "posted_at": "2026-12-07T00:14:26+00:00",
+      "media_id": "18138780724707449",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4046517187921577116"
     },
     {
       "id": "story-lexikon-realzins",
@@ -5621,12 +5624,15 @@
       "id": "post-magisches-dreieck",
       "order": 402,
       "type": "image",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-03/post_dreieck.png"
       ],
       "caption": "Rendite, Sicherheit, Liquidität: Warum du alles gleichzeitig kaum bekommst. Das magische Dreieck der Geldanlage in drei Punkten.\n\nSpeichern für später und teilen mit jemandem, der gerade überlegt, wo sein Geld hin soll.\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#geldanlage #rendite #risiko #finanzbildung #investieren #quantcodeai",
-      "not_before": "2026-12-07T00:10:00Z"
+      "not_before": "2026-12-07T00:10:00Z",
+      "posted_at": "2026-12-07T00:14:39+00:00",
+      "media_id": "18065788376569173",
+      "permalink": "https://www.instagram.com/p/DgoHgZEGqDG/"
     },
     {
       "id": "post-aktiv-passiv",
@@ -5995,49 +6001,61 @@
       "id": "story-ticker-ma-2026-12-07",
       "order": 430,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-07/ma_2026-12-07.png"
       ],
       "caption": "",
       "not_before": "2026-12-07T00:10:00Z",
-      "valid_until": "2026-12-07T21:00:00Z"
+      "valid_until": "2026-12-07T21:00:00Z",
+      "posted_at": "2026-12-07T00:14:48+00:00",
+      "media_id": "18109841216370326",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4046517378719767336"
     },
     {
       "id": "story-ticker-wmt-2026-12-07",
       "order": 431,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-07/wmt_2026-12-07.png"
       ],
       "caption": "",
       "not_before": "2026-12-07T00:10:00Z",
-      "valid_until": "2026-12-07T21:00:00Z"
+      "valid_until": "2026-12-07T21:00:00Z",
+      "posted_at": "2026-12-07T00:14:58+00:00",
+      "media_id": "17991532985881475",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4046517461918254696"
     },
     {
       "id": "story-ticker-hd-2026-12-07",
       "order": 432,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-07/hd_2026-12-07.png"
       ],
       "caption": "",
       "not_before": "2026-12-07T00:10:00Z",
-      "valid_until": "2026-12-07T21:00:00Z"
+      "valid_until": "2026-12-07T21:00:00Z",
+      "posted_at": "2026-12-07T00:15:09+00:00",
+      "media_id": "17969147226227157",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4046517545619828000"
     },
     {
       "id": "story-ticker-mcd-2026-12-07",
       "order": 433,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-07/mcd_2026-12-07.png"
       ],
       "caption": "",
       "not_before": "2026-12-07T00:10:00Z",
-      "valid_until": "2026-12-07T21:00:00Z"
+      "valid_until": "2026-12-07T21:00:00Z",
+      "posted_at": "2026-12-07T00:15:18+00:00",
+      "media_id": "17895420510458037",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4046517631645042968"
     }
   ]
 }
