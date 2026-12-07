@@ -6070,6 +6070,18 @@
       "posted_at": "2026-12-07T01:05:03+00:00",
       "media_id": "17930553720447548",
       "permalink": "https://www.instagram.com/p/DgoNRm3lXUW/"
+    },
+    {
+      "id": "story-trading-update-2026-12-07",
+      "order": 435,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-07/quantcode-ai-trading-update-2026-12-07.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-07T18:10:58Z",
+      "valid_until": "2026-12-07T23:00:00Z"
     }
   ]
 }
