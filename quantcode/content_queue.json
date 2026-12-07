@@ -6061,12 +6061,15 @@
       "id": "post-kurssturz-3fragen",
       "order": 434,
       "type": "image",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-07/post_panik.png"
       ],
       "caption": "Kurs bricht ein: 3 Fragen, die du dir stellen kannst, bevor du etwas tust. Warum fällt der Kurs, wann brauchst du das Geld und was war dein Plan?\n\nSpeichern für später und senden an jemanden, der bei roten Kursen nervös wird.\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#kurssturz #boerse #geldanlage #finanzbildung #investieren #quantcodeai",
-      "not_before": "2026-12-07T00:59:55Z"
+      "not_before": "2026-12-07T00:59:55Z",
+      "posted_at": "2026-12-07T01:05:03+00:00",
+      "media_id": "17930553720447548",
+      "permalink": "https://www.instagram.com/p/DgoNRm3lXUW/"
     }
   ]
 }
