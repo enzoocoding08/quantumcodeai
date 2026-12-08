@@ -1,0 +1,14 @@
+{
+  "name": "barings_hai",
+  "lang": "de",
+  "character": "hai",
+  "handle": "@dasdepotdiary",
+  "brand": "depot diary",
+  "header": "BÖRSENGESCHICHTE · BARINGS 1995",
+  "scenes": [
+    {"say": "Ein einziger Händler versenkt eine 233 Jahre alte Bank.", "type": "title", "lines": [["EIN HÄNDLER.", "white"], ["BANK WEG.", "red"]], "icon": "🏦", "mood": "wow", "gesture": "both", "accent": "red", "hit": "versenkt"},
+    {"say": "Und er versteckt die Verluste monatelang.", "type": "list", "headline": "SO LIEF ES", "items": [{"text": "Riskante Wetten", "at": "er"}, {"text": "Verluste versteckt", "at": "versteckt"}, {"text": "Einsatz erhöht", "at": "monatelang"}], "mood": "smirk", "gesture": "point", "accent": "gold"},
+    {"say": "Am Ende fehlen 827 Millionen Pfund.", "say_as": "Am Ende fehlen achthundertsiebenundzwanzig Millionen Pfund.", "type": "number", "headline": "AM ENDE FEHLEN", "value": 827, "suffix": " Mio. £", "at": "827", "color": "red", "icon": "💸", "mood": "serious", "gesture": "both", "accent": "red", "hit": "827"},
+    {"say": "Folg mir für mehr Börsengeschichten.", "type": "outro", "title": ["MEHR BÖRSEN-", "GESCHICHTEN?"], "question": "Kanntest du die Story? 👇", "disclaimer": "Historisches Beispiel · Keine Anlageberatung", "mood": "happy", "gesture": "wave", "accent": "mint"}
+  ]
+}

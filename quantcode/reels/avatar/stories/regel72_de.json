@@ -1,0 +1,16 @@
+{
+  "name": "regel72",
+  "lang": "de",
+  "character": "fuchs",
+  "handle": "@quantcode_ai",
+  "brand": "QuantCode AI",
+  "header": "GELD-MATHE · 72-REGEL",
+  "scenes": [
+    {"say": "Die 72-Regel zeigt dir in zehn Sekunden, wann sich dein Geld verdoppelt.", "type": "title", "lines": [["WANN VERDOPPELT", "white"], ["SICH DEIN GELD?", "gold"]], "icon": "⏱️", "mood": "wow", "gesture": "both", "accent": "gold", "hit": "verdoppelt"},
+    {"say": "Teile einfach 72 durch den Zinssatz in Prozent pro Jahr.", "type": "list", "headline": "DIE FORMEL", "items": [{"text": "72 ÷ Zinssatz in %", "at": "72"}, {"text": "= Jahre bis zur Verdopplung", "at": "Jahr"}], "mood": "explain", "gesture": "point", "accent": "blue"},
+    {"say": "Bei 4 Prozent dauert es etwa 18 Jahre, bei 8 Prozent nur etwa 9.", "say_as": "Bei vier Prozent dauert es etwa achtzehn Jahre, bei acht Prozent nur etwa neun.", "type": "bars", "headline": "JAHRE BIS ZUR VERDOPPELUNG", "bars": [{"label": "4 % pro Jahr", "value": 18, "display": "≈ 18 Jahre", "color": "blue", "at": "18"}, {"label": "8 % pro Jahr", "value": 9, "display": "≈ 9 Jahre", "color": "mint", "at": "nur"}], "note": "Faustformel · gerundet", "mood": "explain", "gesture": "point", "accent": "blue"},
+    {"say": "Aus 1.000 Euro werden bei 8 % nach 9 Jahren rund 2.000 Euro.", "say_as": "Aus tausend Euro werden bei acht Prozent nach neun Jahren rund zweitausend Euro.", "type": "number", "headline": "AUS 1.000 € WERDEN", "from": 1000, "value": 2000, "prefix": "≈ ", "suffix": " €", "note": "Rechenbeispiel · 8 % pro Jahr · 9 Jahre", "icon": "💶", "color": "mint", "mood": "happy", "gesture": "both", "accent": "mint", "at": "2.000"},
+    {"say": "Es ist nur eine Näherung: Echte Renditen schwanken, und Gebühren und Steuern fehlen in der Rechnung.", "type": "list", "headline": "WICHTIG", "items": [{"text": "Nur eine Näherung", "at": "Näherung"}, {"text": "Renditen schwanken", "at": "schwanken"}, {"text": "Gebühren & Steuern fehlen", "at": "Gebühren"}], "mood": "serious", "gesture": "point", "accent": "red"},
+    {"say": "Speicher dir die Regel ab und schick sie jemandem, der sparen will.", "type": "outro", "title": ["MEHR GELD-", "MATHE?"], "question": "Welchen Zinssatz rechnest du? 👇", "disclaimer": "Bildung · Keine Anlageberatung", "mood": "happy", "gesture": "wave", "accent": "mint"}
+  ]
+}
