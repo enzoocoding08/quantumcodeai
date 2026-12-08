@@ -49,4 +49,6 @@ python3 quantcode/social/queue_runner.py --max 8 --max-feed 1   # braucht IG_* E
 
 ## Nachschub
 
+Standardformat ab 9.12.: Avatar-Reel (Tierfigur, siehe quantcode/reels/avatar/README.md) ca. alle 3 Tage, dazwischen Pexels-Reel/-Bild und Karten-Posts.
+
 Mindestens ~10 `pending` Items vorhalten. Formate mischen: Boersen-Lexikon-Story, Quiz (Frage + Aufloesung 3 h spaeter), Mythen-Check-Karussell, Pexels-Reel, 4:5-Bild, Konzept-Story.
