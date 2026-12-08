@@ -37,7 +37,27 @@ const wt = (k,sub,fallback=0)=>{const w=S[k].words.find(w=>w.w.toLowerCase().inc
 
 let ACCENT=[], MOOD=[], GEST=[], HITLIST=[];
 // ---------- Hintergrund ----------
+function backgroundPlum(t,k){
+  const acc=ACCENT[k];
+  let g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'#2c1040');g.addColorStop(.5,'#1a0b2e');g.addColorStop(1,'#0c0618');
+  x.fillStyle=g;x.fillRect(0,0,W,H);
+  const blob=(px,py,r,col,a)=>{const gr=x.createRadialGradient(px,py,0,px,py,r);gr.addColorStop(0,col);gr.addColorStop(1,'rgba(0,0,0,0)');x.globalAlpha=a;x.fillStyle=gr;x.fillRect(px-r,py-r,2*r,2*r);x.globalAlpha=1};
+  blob(900+80*Math.sin(t*.35),300+70*Math.cos(t*.3),640,acc,.18);
+  blob(150+70*Math.cos(t*.3),1000+90*Math.sin(t*.26),600,'#ff7a45',.16);
+  blob(540,1560,680,'#00d0c0',.13);
+  // diagonale Streifen statt Gitter
+  x.save();x.strokeStyle='rgba(255,190,140,.07)';x.lineWidth=26;
+  const off=(t*40)%160;
+  for(let d=-H-160+off;d<W+160;d+=160){x.beginPath();x.moveTo(d,H);x.lineTo(d+H*.58,0);x.stroke()}
+  x.restore();
+  // aufsteigende Ringe
+  x.save();x.lineWidth=3;
+  for(let i=0;i<22;i++){const px=rnd(i)*W,py=((rnd(i+50)*H - t*(24+rnd(i+9)*50))%H+H)%H,r=10+rnd(i+7)*30;x.globalAlpha=.14+.3*rnd(i+3);x.strokeStyle=i%3?'#ffc9a1':acc;x.beginPath();x.arc(px,py,r,0,7);x.stroke()}
+  x.restore();
+  x.globalAlpha=1;
+}
 function background(t,k){
+  if(DATA.cfg.theme==='plum')return backgroundPlum(t,k);
   const acc=ACCENT[k];
   let g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0c1128');g.addColorStop(.55,'#0a0e1f');g.addColorStop(1,'#070915');
   x.fillStyle=g;x.fillRect(0,0,W,H);
