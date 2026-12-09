@@ -5683,12 +5683,15 @@
       "id": "story-quiz-klumpen-loesung",
       "order": 406,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-03/quiz_klumpen_loesung.png"
       ],
       "caption": "",
-      "not_before": "2026-12-09T18:20:00Z"
+      "not_before": "2026-12-09T18:20:00Z",
+      "posted_at": "2026-12-09T18:24:38+00:00",
+      "media_id": "18093232190275898",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4048515443124251813"
     },
     {
       "id": "story-lexikon-fomo",
