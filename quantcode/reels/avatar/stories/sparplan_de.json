@@ -1,0 +1,16 @@
+{
+  "name": "sparplan_quant",
+  "lang": "de",
+  "character": "quant",
+  "handle": "@quantcode_ai",
+  "brand": "QuantCode AI",
+  "header": "BÖRSEN-MATHE · SPARPLAN",
+  "scenes": [
+    {"say": "Du sparst 100 € im Monat. Was wird daraus nach 30 Jahren?", "say_as": "Du sparst hundert Euro im Monat. Was wird daraus nach dreißig Jahren?", "type": "title", "lines": [["100 € IM MONAT", "white"], ["WAS WIRD DARAUS?", "gold"]], "icon": "🗓️", "mood": "wow", "gesture": "both", "accent": "gold", "hit": "30", "look": "candles"},
+    {"say": "Annahme: 100 € monatlich, 5 % pro Jahr, jeden Monat verzinst.", "say_as": "Annahme: hundert Euro monatlich, fünf Prozent pro Jahr, jeden Monat verzinst.", "type": "list", "headline": "DAS RECHENBEISPIEL", "items": [{"text": "100 € pro Monat", "at": "100"}, {"text": "5 % pro Jahr (Annahme)", "at": "pro"}, {"text": "Monatlich verzinst", "at": "verzinst."}], "mood": "explain", "gesture": "point", "accent": "blue", "look": "spotlight"},
+    {"say": "Nach 10 Jahren sind es etwa 15.500 €, nach 20 etwa 41.100 €.", "say_as": "Nach zehn Jahren sind es etwa fünfzehntausendfünfhundert Euro, nach zwanzig etwa einundvierzigtausendeinhundert Euro.", "type": "bars", "headline": "KONTOSTAND IM BEISPIEL", "bars": [{"label": "Nach 10 Jahren", "value": 15500, "display": "≈ 15.500 €", "color": "blue", "at": "15.500"}, {"label": "Nach 20 Jahren", "value": 41100, "display": "≈ 41.100 €", "color": "mint", "at": "41.100"}], "note": "Rechenbeispiel · 5 % Annahme", "mood": "explain", "gesture": "point", "accent": "blue", "look": "candles"},
+    {"say": "Nach 30 Jahren sind es etwa 83.200 €, eingezahlt hast du nur 36.000 €.", "say_as": "Nach dreißig Jahren sind es etwa dreiundachtzigtausendzweihundert Euro, eingezahlt hast du nur sechsunddreißigtausend Euro.", "type": "number", "headline": "NACH 30 JAHREN", "from": 0, "value": 83200, "prefix": "≈ ", "suffix": " €", "note": "Rechenbeispiel · eingezahlt: 36.000 €", "icon": "📈", "color": "mint", "mood": "happy", "gesture": "both", "accent": "mint", "at": "83.200", "look": "spotlight"},
+    {"say": "Das ist nur ein Rechenbeispiel: Echte Renditen schwanken, Gebühren und Steuern fehlen.", "type": "list", "headline": "WICHTIG", "items": [{"text": "5 % ist nur eine Annahme", "at": "Rechenbeispiel:"}, {"text": "Echte Renditen schwanken", "at": "schwanken,"}, {"text": "Gebühren & Steuern fehlen", "at": "Gebühren"}], "mood": "serious", "gesture": "point", "accent": "red", "look": "spotlight"},
+    {"say": "Rechne es mit deinem eigenen Betrag nach und folge uns für mehr Börsen-Mathe.", "type": "outro", "title": ["MEHR BÖRSEN-", "MATHE?"], "question": "Wie viel würdest du sparen? 👇", "disclaimer": "Bildung · Keine Anlageberatung", "mood": "happy", "gesture": "wave", "accent": "mint", "look": "skyline"}
+  ]
+}
