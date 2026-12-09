@@ -5851,12 +5851,15 @@
       "id": "post-umsatz-gewinn-marge",
       "order": 418,
       "type": "image",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-05/post_marge.png"
       ],
       "caption": "Umsatz, Gewinn, Marge: drei Zahlen, die jedes Unternehmen erklären. Und warum eine Marge allein noch nichts sagt.\n\nSpeichern für später und senden an jemanden, der gerade Geschäftsberichte entdeckt.\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#aktien #kennzahlen #marge #finanzbildung #investieren #quantcodeai",
-      "not_before": "2026-12-09T09:45:00Z"
+      "not_before": "2026-12-09T09:45:00Z",
+      "posted_at": "2026-12-09T10:44:21+00:00",
+      "media_id": "18111971189291435",
+      "permalink": "https://www.instagram.com/p/DguZKRvkQ08/"
     },
     {
       "id": "post-gesamtrendite",
