@@ -1,0 +1,67 @@
+{
+ "name": "trader_overfitting",
+ "lang": "en",
+ "character": "trader",
+ "handle": "@quant_code_ai",
+ "brand": "quant code ai",
+ "header": "QUANT BASICS · OVERFITTING",
+ "scenes": [
+  {
+   "say": "Your backtest looks perfect. That can be the problem.",
+   "type": "title",
+   "mood": "wow",
+   "accent": "gold",
+   "lines": [
+    [
+     "PERFECT",
+     "white"
+    ],
+    [
+     "BACKTEST?",
+     "gold"
+    ]
+   ],
+   "icon": "🧪",
+   "hit": "problem",
+   "photo": "stock chart monitor dark",
+   "gesture": "both"
+  },
+  {
+   "say": "Test enough rules on old data, and one of them will shine by pure luck.",
+   "type": "list",
+   "mood": "explain",
+   "accent": "blue",
+   "headline": "THE TRAP",
+   "items": [
+    {
+     "text": "Many rules tested",
+     "at": "rules"
+    },
+    {
+     "text": "Same old data",
+     "at": "data"
+    },
+    {
+     "text": "One wins by luck",
+     "at": "luck"
+    }
+   ],
+   "look": "spotlight",
+   "gesture": "point"
+  },
+  {
+   "say": "Follow for more market math.",
+   "type": "outro",
+   "mood": "happy",
+   "accent": "mint",
+   "title": [
+    "MORE MARKET",
+    "MATH?"
+   ],
+   "question": "Did this happen to you? 👇",
+   "disclaimer": "Educational only · Not financial advice",
+   "look": "skyline",
+   "gesture": "wave"
+  }
+ ]
+}

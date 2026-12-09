@@ -1,7 +1,7 @@
 """Ein Avatar-Story-Reel aus einer JSON-Datei bauen.
 
-  python make_reel.py examples/barings_de.json --voice none --stills   # Vorschau ohne Sprach-Kontingent
-  python make_reel.py examples/barings_de.json                        # fertiges Reel mit Stimme
+  python make_reel.py examples/quant_en.json --voice none --stills   # Vorschau ohne Sprach-Kontingent
+  python make_reel.py examples/quant_en.json                        # fertiges Reel mit Stimme
 
 Ergebnis in out/<name>/: reel.mp4, contact.jpg (oder sheet.jpg bei --stills)
 Braucht: Python (numpy, requests, pillow), ffmpeg, Node >= 22, Chrome/Edge/Chromium.
@@ -9,6 +9,7 @@ ELEVENLABS_API_KEY aus der Umgebung oder per --env <pfad-zur-.env>.
 """
 import argparse
 import base64
+import hashlib
 import json
 import os
 import shutil
@@ -22,13 +23,18 @@ import numpy as np
 KIT = Path(__file__).resolve().parent
 SR, FPS = 44100, 30
 DEFAULT_VOICE = "EXAVITQu4vr4xnSDxMaL"  # "Sarah"
-CHARACTERS = ("fuchs", "bulle", "baer", "hai")
-TYPES = ("title", "number", "list", "bars", "line", "outro")
+CHARACTERS = ("fuchs", "bulle", "baer", "hai",
+              "minister", "moderatorin", "trader", "professor", "oma", "baron", "quant", "detektiv")
+# passende ElevenLabs-Standardstimme je Figur (ueberschreibbar mit "voice_id" im JSON)
+VOICES = {"minister": "cjVigY5qzO86Huf0OWal", "trader": "TX3LPaxmHKxFdv7VOQHJ", "professor": "pqHfZKP75CvOlQylNhV4",
+          "baron": "JBFqnCBsd6RMkjVDRZzb", "detektiv": "nPczCjzI2devNBz1zQrb", "oma": "XrExE9yKIg1WjnnlVkGX",
+          "quant": "Xb7hH8MSUJpSbSDYk0k2", "bulle": "EXAVITQu4vr4xnSDxMaL"}
+TYPES = ("title", "number", "list", "bars", "line", "cast", "outro")
 
 ap = argparse.ArgumentParser()
 ap.add_argument("story")
 ap.add_argument("--voice", choices=["eleven", "edge", "none"], default="edge")
-ap.add_argument("--env", help=".env-Datei mit ELEVENLABS_API_KEY")
+ap.add_argument("--env", help=".env-Datei mit ELEVENLABS_API_KEY und PEXELS_API_KEY")
 ap.add_argument("--stills", action="store_true", help="nur ein Vorschaubild je Szene")
 ap.add_argument("--out", default=str(KIT / "out"))
 args = ap.parse_args()
@@ -43,7 +49,7 @@ for i, s in enumerate(scenes):
     if s.get("say_as") and len(s["say_as"].split()) != len(s["say"].split()):
         sys.exit(f"Szene {i}: say_as braucht gleich viele Woerter wie say")
 cfg.setdefault("lang", "de")
-cfg.setdefault("label", "Figur & Stimme computergeneriert" if cfg["lang"] == "de" else "Character & voice computer-generated")
+cfg.setdefault("label", "KI-Avatar · Figur & Stimme computergeneriert" if cfg["lang"] == "de" else "AI avatar · computer-generated character & voice")
 O = Path(args.out) / cfg["name"]
 O.mkdir(parents=True, exist_ok=True)
 
@@ -51,6 +57,51 @@ shown = [s["say"] for s in scenes]
 spoken = [s.get("say_as") or s["say"] for s in scenes]
 text = " ".join(spoken)
 print(f"{len(text)} Zeichen Sprechtext")
+
+
+def secret(name):
+    value = os.environ.get(name)
+    if not value and args.env:
+        for line in Path(args.env).read_text(encoding="utf-8").splitlines():
+            if line.startswith(name + "="):
+                value = line.split("=", 1)[1].strip().strip('"')
+    return value
+
+
+def photos():
+    """Pexels-Fotos fuer Szenen mit "photo": "<Suchbegriff>" holen (zwischengespeichert)."""
+    wanted = [s for s in scenes if s.get("photo")]
+    if not wanted:
+        return {}
+    import io
+    import requests
+    from PIL import Image, ImageOps
+    key, found, credits = secret("PEXELS_API_KEY"), {}, []
+    for s in wanted:
+        pick = int(s.get("photo_pick", 0))
+        tag = hashlib.md5(f"{s['photo']}|{pick}".encode()).hexdigest()[:10]
+        file, meta = O / f"photo_{tag}.jpg", O / f"photo_{tag}.txt"
+        if not file.exists():
+            if not key:
+                print("Hinweis: PEXELS_API_KEY fehlt, gezeichneter Hintergrund wird verwendet")
+                break
+            r = requests.get("https://api.pexels.com/v1/search", headers={"Authorization": key},
+                             params={"query": s["photo"], "orientation": "portrait", "per_page": 15}, timeout=60)
+            r.raise_for_status()
+            hits = r.json().get("photos", [])
+            if not hits:
+                print("Hinweis: kein Pexels-Foto fuer", s["photo"])
+                continue
+            hit = hits[pick % len(hits)]
+            img = requests.get(hit["src"]["large2x"], timeout=90)
+            img.raise_for_status()
+            ImageOps.fit(Image.open(io.BytesIO(img.content)).convert("RGB"), (1080, 1920)).save(file, quality=86)
+            meta.write_text(f"{hit['photographer']} · {hit['url']}", encoding="utf-8")
+        s["_photo"] = tag
+        found[tag] = "data:image/jpeg;base64," + base64.b64encode(file.read_bytes()).decode()
+        credits.append(f"{s['photo']}: {meta.read_text(encoding='utf-8')}")
+    (O / "credits.txt").write_text("Fotos von Pexels\n" + "\n".join(credits) + "\n", encoding="utf-8")
+    return found
 
 
 def silent_alignment():
@@ -71,15 +122,11 @@ def eleven():
         if "".join(al["characters"]) == text:
             return al
     import requests
-    key = os.environ.get("ELEVENLABS_API_KEY")
-    if not key and args.env:
-        for line in Path(args.env).read_text(encoding="utf-8").splitlines():
-            if line.startswith("ELEVENLABS_API_KEY="):
-                key = line.split("=", 1)[1].strip().strip('"')
+    key = secret("ELEVENLABS_API_KEY")
     if not key:
         sys.exit("ELEVENLABS_API_KEY fehlt (Umgebung oder --env)")
     r = requests.post(
-        f"https://api.elevenlabs.io/v1/text-to-speech/{cfg.get('voice_id', DEFAULT_VOICE)}/with-timestamps",
+        f"https://api.elevenlabs.io/v1/text-to-speech/{cfg.get('voice_id') or VOICES.get(cfg['character'], DEFAULT_VOICE)}/with-timestamps",
         headers={"xi-api-key": key, "Content-Type": "application/json"},
         json={"text": text, "model_id": "eleven_multilingual_v2",
               "voice_settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.3}},
@@ -90,6 +137,10 @@ def eleven():
     cache_v.write_bytes(base64.b64decode(j["audio_base64"]))
     cache_a.write_text(json.dumps(j["alignment"], ensure_ascii=False), encoding="utf-8")
     return j["alignment"]
+
+
+EDGE_VOICES = {("quant", "de"): "de-DE-KatjaNeural", ("moderatorin", "de"): "de-DE-AmalaNeural", ("quant", "en"): "en-US-JennyNeural",
+               ("oma", "de"): "de-DE-AmalaNeural", ("professor", "de"): "de-DE-KillianNeural", ("trader", "de"): "de-DE-ConradNeural"}
 
 
 def edge():
@@ -103,7 +154,7 @@ def edge():
     import certifi
     certifi.where = lambda: os.environ.get("SSL_CERT_FILE", "/root/.ccr/ca-bundle.crt")
     import edge_tts
-    voice_name = cfg.get("edge_voice", "de-DE-ConradNeural" if cfg["lang"] == "de" else "en-US-GuyNeural")
+    voice_name = cfg.get("edge_voice") or EDGE_VOICES.get((cfg["character"], cfg["lang"])) or ("de-DE-ConradNeural" if cfg["lang"] == "de" else "en-US-GuyNeural")
     rate = cfg.get("edge_rate", "+0%")
 
     async def run():
@@ -113,7 +164,13 @@ def edge():
                 if ch["type"] == "audio":
                     f.write(ch["data"])
                 elif ch["type"] == "WordBoundary":
-                    words.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7))
+                    a, b, parts = ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"].split()
+                    tot = sum(len(q) for q in parts) or 1
+                    pos = a
+                    for q in parts:  # zusammengezogene Woerter ("der Weg") wieder aufteilen
+                        nxt = pos + (b - a) * len(q) / tot
+                        words.append((pos, nxt))
+                        pos = nxt
         return words
 
     wb = asyncio.run(run())
@@ -164,10 +221,11 @@ voice = np.pad(voice, (0, max(0, n - len(voice))))[:n]
 hop = SR // FPS
 env = np.array([np.sqrt(np.mean(voice[i:i + hop] ** 2) + 1e-12) for i in range(0, n, hop)])
 env = np.clip(env / max(1e-3, np.percentile(env, 95)), 0, 1)
+pictures = photos()
 (O / "data.js").write_text("const DATA=" + json.dumps(
-    {"cfg": cfg, "character": cfg["character"], "sentences": sents, "align": align,
+    {"photos": pictures, "cfg": cfg, "character": cfg["character"], "sentences": sents, "align": align,
      "env": [round(float(v), 3) for v in env], "fps": FPS, "duration": dur}, ensure_ascii=False) + ";", encoding="utf-8")
-for f in ("scene.html", "chars.js"):
+for f in ("scene.html", "chars.js", "people.js"):
     shutil.copy(KIT / "engine" / f, O / f)
 
 

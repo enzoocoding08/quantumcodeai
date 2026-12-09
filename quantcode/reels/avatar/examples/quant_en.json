@@ -1,0 +1,69 @@
+{
+ "name": "quant_drawdown",
+ "lang": "en",
+ "character": "quant",
+ "handle": "@quant_code_ai",
+ "brand": "quant code ai",
+ "header": "MARKET MATH · DRAWDOWNS",
+ "scenes": [
+  {
+   "say": "Lose fifty percent, and you need one hundred percent to get back.",
+   "type": "title",
+   "mood": "wow",
+   "accent": "red",
+   "lines": [
+    [
+     "LOSE 50%?",
+     "red"
+    ],
+    [
+     "YOU NEED +100%",
+     "white"
+    ]
+   ],
+   "icon": "📉",
+   "hit": "hundred",
+   "photo": "computer code screen dark",
+   "gesture": "both"
+  },
+  {
+   "say": "One thousand dollars falls to five hundred. Now it has to double.",
+   "type": "bars",
+   "mood": "explain",
+   "accent": "blue",
+   "headline": "THE MATH",
+   "bars": [
+    {
+     "label": "Start",
+     "value": 1000,
+     "display": "$1,000",
+     "color": "blue"
+    },
+    {
+     "label": "After -50%",
+     "value": 500,
+     "display": "$500",
+     "color": "red",
+     "at": "falls"
+    }
+   ],
+   "note": "Arithmetic example",
+   "look": "candles",
+   "gesture": "point"
+  },
+  {
+   "say": "Follow for more market math.",
+   "type": "outro",
+   "mood": "happy",
+   "accent": "mint",
+   "title": [
+    "MORE MARKET",
+    "MATH?"
+   ],
+   "question": "Did you know this? 👇",
+   "disclaimer": "Educational only · Not financial advice",
+   "look": "skyline",
+   "gesture": "wave"
+  }
+ ]
+}

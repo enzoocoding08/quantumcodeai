@@ -294,15 +294,43 @@ const CHARS = {
 };
 
 function drawChar(t, k) {
-  const ch = CHARS[DATA.character], acc = ACCENT[k], mood = MOOD[k];
+  const ch = CHARS[DATA.cfg.scenes[k].character || DATA.character], acc = ACCENT[k], mood = MOOD[k];
   const m = mouthState(t), amp = envAt(t);
   const bob = Math.sin(t * 2.1) * 5 - amp * 10;
   const tilt = Math.sin(t * .9) * .032 + Math.sin(t * 2.3) * .01 + (mood === 'smirk' ? .055 : 0);
   let punch = 0; for (const h of HITS()) { const d = t - h; if (d >= 0 && d < .7) punch = Math.max(punch, Math.sin(clamp(d / .7) * Math.PI)); }
   const enter = eo((t + .18) / .45);
-  x.save(); x.translate(540, 1606 + (1 - enter) * 80 - punch * 14); x.scale(1.04 + .07 * punch, 1.04 + .07 * punch);
+  const size = ch.human ? .94 : 1.04;
+  x.save(); x.translate(540, (ch.human ? 1628 : 1606) + (1 - enter) * 80 - punch * 14); x.scale(size + .06 * punch, size + .06 * punch);
   const halo = x.createRadialGradient(0, -110, 40, 0, -110, 440); halo.addColorStop(0, acc); halo.addColorStop(1, 'rgba(0,0,0,0)');
   x.globalAlpha = .27 + amp * .13; x.fillStyle = halo; x.beginPath(); x.arc(0, -110, 440, 0, TAU); x.fill(); x.globalAlpha = 1;
+
+  const cyc = (t + .9) % 3.2; const blink = cyc < .17 ? Math.abs(cyc - .085) / .085 : 1;
+  const since = t - S[k].s;
+  const lookY = (since < 1 && k > 0) ? -9 * Math.sin(clamp(since) * Math.PI) : 0, lookX = Math.sin(t * .7) * 4;
+  const wink = k === S.length - 1 && t > S[k].e - .55 && t < S[k].e + .2;
+  const e = (d) => ({
+    open: (wink && d === 1) ? 0 : blink * (mood === 'serious' ? .88 : 1), happy: wink,
+    wide: mood === 'wow' ? 1.13 : 1, angry: mood === 'serious', lookX, lookY,
+  });
+  const gest = GEST[k], st = S[k].s;
+  const next = k + 1 < S.length ? S[k + 1].s : DUR;
+  const p = gest ? clamp((t - st - .12) / .38) * clamp((next - .1 - t) / .25 + (k === S.length - 1 ? 9 : 0)) : 0;
+
+  if (ch.human) {
+    const pose = () => { x.translate(0, bob); x.translate(0, 70); x.rotate(tilt * .8); x.translate(0, -70); };
+    x.save(); pose(); ch.back(acc); x.restore();
+    x.save(); x.translate(0, bob * .35); HUMAN.neck(ch.p); ch.body(acc); x.restore();
+    x.save(); pose(); ch.head(acc, { m, mood, e, amp }); x.restore();
+    const busy = ch.propSide === -1 ? (gest === 'both' ? p : 0) : (ch.propSide === 1 ? p : 0);
+    x.save(); x.globalAlpha = 1 - clamp(busy * 3); x.translate(0, bob * .35); ch.prop(acc, t); x.restore();
+    const hand = (side, type) => HUMAN.gestureHand(side, p, type, t, ch.p.skin, ch.sleeve);
+    if (gest === 'point') hand(1, 'point');
+    if (gest === 'both') { hand(1, 'open'); hand(-1, 'open'); }
+    if (gest === 'wave') hand(1, 'wave');
+    x.restore();
+    return;
+  }
 
   x.save(); x.translate(0, bob * .35); put(layer(ch.name + 'body' + acc, (g) => ch.body(g, acc))); x.restore();
 
@@ -316,21 +344,10 @@ function drawChar(t, k) {
   });
   put(layer(ch.name + 'head' + acc, (g) => ch.head(g, acc)));
 
-  const cyc = (t + .9) % 3.2; const blink = cyc < .17 ? Math.abs(cyc - .085) / .085 : 1;
-  const since = t - S[k].s;
-  const lookY = (since < 1 && k > 0) ? -9 * Math.sin(clamp(since) * Math.PI) : 0, lookX = Math.sin(t * .7) * 4;
-  const wink = k === S.length - 1 && t > S[k].e - .55 && t < S[k].e + .2;
-  const e = (d) => ({
-    open: (wink && d === 1) ? 0 : blink * (mood === 'serious' ? .88 : 1), happy: wink,
-    wide: mood === 'wow' ? 1.13 : 1, angry: mood === 'serious', lookX, lookY,
-  });
   ch.face(t, m, mood, e);
   x.restore();
 
   // Pfoten
-  const gest = GEST[k], st = S[k].s;
-  const next = k + 1 < S.length ? S[k + 1].s : DUR;
-  const p = gest ? clamp((t - st - .12) / .38) * clamp((next - .1 - t) / .25 + (k === S.length - 1 ? 9 : 0)) : 0;
   if (gest === 'point') paw(1, p, 'point', t, ch.skin, ch.sleeve, ch.pad);
   if (gest === 'both') { paw(1, p, 'open', t, ch.skin, ch.sleeve, ch.pad); paw(-1, p, 'open', t, ch.skin, ch.sleeve, ch.pad); }
   if (gest === 'wave') paw(1, p, 'wave', t, ch.skin, ch.sleeve, ch.pad);

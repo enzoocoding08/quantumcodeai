@@ -41,14 +41,14 @@ ws.addEventListener('message', (ev) => {
 });
 const send = (method, params) => new Promise((res) => { const i = ++id; pending.set(i, res); ws.send(JSON.stringify({ id: i, method, params })); });
 const evaluate = async (expression) => {
-  const m = await send('Runtime.evaluate', { expression, returnByValue: true });
+  const m = await send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true });
   if (m.result.exceptionDetails) throw new Error(JSON.stringify(m.result.exceptionDetails.exception?.description || m.result.exceptionDetails));
   return m.result.result.value;
 };
 const frame = async (t) => Buffer.from((await evaluate(`render(${t}); document.getElementById('c').toDataURL('image/jpeg',0.94)`)).split(',')[1], 'base64');
 
 try {
-  for (let i = 0; i < 100; i++) { if (await evaluate("typeof DATA!=='undefined' && typeof init==='function' && typeof CHARS!=='undefined'")) break; await sleep(100); }
+  for (let i = 0; i < 100; i++) { if (await evaluate("typeof DATA!=='undefined' && typeof init==='function' && typeof CHARS!=='undefined' && typeof HUMAN!=='undefined'")) break; await sleep(100); }
   const dur = await evaluate('init()');
   if (mode === 'stills') {
     for (const [n, t] of arg.split(',').entries()) fs.writeFileSync(path.join(work, `still_${String(n).padStart(2, '0')}.jpg`), await frame(Number(t)));

@@ -1,0 +1,15 @@
+{
+  "name": "drawdown_quant",
+  "lang": "de",
+  "character": "quant",
+  "handle": "@quantcode_ai",
+  "brand": "QuantCode AI",
+  "header": "BÖRSEN-MATHE · DRAWDOWN",
+  "scenes": [
+    {"say": "Verlierst du 50 %, brauchst du +100 %, um wieder auf Start zu kommen.", "say_as": "Verlierst du fünfzig Prozent, brauchst du hundert Prozent, um wieder auf Start zu kommen.", "type": "title", "lines": [["VERLUST −50 %?", "red"], ["DU BRAUCHST +100 %", "white"]], "icon": "📉", "mood": "wow", "gesture": "both", "accent": "red", "hit": "brauchst", "look": "spotlight"},
+    {"say": "Aus 1.000 Euro werden nach minus 50 % nur noch 500 Euro.", "say_as": "Aus tausend Euro werden nach minus fünfzig Prozent nur noch fünfhundert Euro.", "type": "bars", "headline": "DIE RECHNUNG", "bars": [{"label": "Start", "value": 1000, "display": "1.000 €", "color": "blue", "at": "1.000"}, {"label": "Nach −50 %", "value": 500, "display": "500 €", "color": "red", "at": "nur"}], "note": "Rechenbeispiel", "mood": "explain", "gesture": "point", "accent": "blue", "look": "candles"},
+    {"say": "Um wieder auf 1.000 Euro zu kommen, müssen die 500 Euro um 100 % steigen.", "say_as": "Um wieder auf tausend Euro zu kommen, müssen die fünfhundert Euro um hundert Prozent steigen.", "type": "number", "headline": "NÖTIG ZUM AUSGLEICHEN", "from": 0, "value": 100, "prefix": "+", "suffix": " %", "note": "Rechenbeispiel", "icon": "🔁", "color": "gold", "mood": "serious", "gesture": "both", "accent": "gold", "at": "100", "look": "candles"},
+    {"say": "Je tiefer der Verlust, desto steiler der Weg zurück.", "type": "list", "headline": "VERLUST → NÖTIGES PLUS", "items": [{"text": "−10 %  →  +11 %", "at": "tiefer"}, {"text": "−20 %  →  +25 %", "at": "steiler"}, {"text": "−30 %  →  +43 %", "at": "zurück"}], "mood": "explain", "gesture": "point", "accent": "blue", "look": "spotlight"},
+    {"say": "Speicher dir das ab und folge uns für mehr Börsen-Mathe.", "type": "outro", "title": ["MEHR BÖRSEN-", "MATHE?"], "question": "Hattest du das gewusst? 👇", "disclaimer": "Bildung · Keine Anlageberatung", "mood": "happy", "gesture": "wave", "accent": "mint", "look": "skyline"}
+  ]
+}
