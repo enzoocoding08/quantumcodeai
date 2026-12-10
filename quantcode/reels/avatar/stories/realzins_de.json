@@ -1,0 +1,16 @@
+{
+  "name": "realzins_quant",
+  "lang": "de",
+  "character": "quant",
+  "handle": "@quantcode_ai",
+  "brand": "QuantCode AI",
+  "header": "BÖRSEN-MATHE · REALZINS",
+  "scenes": [
+    {"say": "2 % Zinsen, aber 3 % Inflation: Wird dein Geld mehr wert?", "say_as": "Zwei Prozent Zinsen, aber drei Prozent Inflation: Wird dein Geld mehr wert?", "type": "title", "lines": [["2 % ZINSEN,", "white"], ["3 % INFLATION?", "red"]], "icon": "🛒", "mood": "wow", "gesture": "both", "accent": "red", "hit": "Inflation:", "look": "spotlight"},
+    {"say": "Aus 1.000 Euro werden nach einem Jahr 1.020 Euro auf dem Konto.", "say_as": "Aus tausend Euro werden nach einem Jahr eintausendzwanzig Euro auf dem Konto.", "type": "bars", "headline": "AUF DEM KONTO", "bars": [{"label": "Start", "value": 1000, "display": "1.000 €", "color": "blue", "at": "1.000"}, {"label": "Nach 1 Jahr (2 %)", "value": 1020, "display": "1.020 €", "color": "mint", "at": "1.020"}], "note": "Rechenbeispiel", "mood": "explain", "gesture": "point", "accent": "blue", "look": "candles"},
+    {"say": "Deine 1.020 € haben dann die Kaufkraft von nur noch etwa 990 € von heute.", "say_as": "Deine eintausendzwanzig Euro haben dann die Kaufkraft von nur noch etwa neunhundertneunzig Euro von heute.", "type": "number", "headline": "KAUFKRAFT DER 1.020 €", "from": 1020, "value": 990, "prefix": "≈ ", "suffix": " €", "note": "Rechenbeispiel · 1.020 € ÷ 1,03", "icon": "📉", "color": "red", "mood": "serious", "gesture": "both", "accent": "red", "at": "990", "look": "candles"},
+    {"say": "Faustregel: Realzins ist ungefähr Zins minus Inflation, hier also etwa minus 1 %.", "say_as": "Faustregel: Realzins ist ungefähr Zins minus Inflation, hier also etwa minus ein Prozent.", "type": "list", "headline": "DIE FAUSTREGEL", "items": [{"text": "Zins: 2 %", "at": "Zins"}, {"text": "− Inflation: 3 %", "at": "Inflation,"}, {"text": "= Realzins ca. −1 %", "at": "minus"}], "mood": "explain", "gesture": "point", "accent": "blue", "look": "spotlight"},
+    {"say": "Das ist nur ein Rechenbeispiel: Zinsen und Inflation ändern sich ständig.", "type": "list", "headline": "WICHTIG", "items": [{"text": "Nur ein Rechenbeispiel", "at": "Rechenbeispiel:"}, {"text": "Zinsen schwanken", "at": "Zinsen"}, {"text": "Inflation schwankt", "at": "Inflation"}], "mood": "serious", "gesture": "point", "accent": "red", "look": "spotlight"},
+    {"say": "Speicher dir das ab und folge uns für mehr Börsen-Mathe.", "type": "outro", "title": ["MEHR BÖRSEN-", "MATHE?"], "question": "Wusstest du das? 👇", "disclaimer": "Bildung · Keine Anlageberatung", "mood": "happy", "gesture": "wave", "accent": "mint", "look": "skyline"}
+  ]
+}
