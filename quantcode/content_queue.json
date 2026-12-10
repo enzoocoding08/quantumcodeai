@@ -5697,12 +5697,15 @@
       "id": "story-lexikon-fomo",
       "order": 407,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-03/lexikon_fomo.png"
       ],
       "caption": "",
-      "not_before": "2026-12-10T12:05:00Z"
+      "not_before": "2026-12-10T12:05:00Z",
+      "posted_at": "2026-12-10T12:12:41+00:00",
+      "media_id": "17884339470554185",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4049053016833878121"
     },
     {
       "id": "story-trading-update-2026-12-03",
