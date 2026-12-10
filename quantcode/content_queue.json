@@ -6438,6 +6438,72 @@
    ],
    "caption": "2 % Zinsen, aber 3 % Inflation: Wird dein Geld mehr wert? 🛒\n\nRechenbeispiel:\n• 1.000 € → nach 1 Jahr 1.020 € auf dem Konto (2 %)\n• Kosten die Waren 3 % mehr, haben die 1.020 € die Kaufkraft von nur noch ca. 990 € von heute\n• Faustregel: Realzins ≈ Zins − Inflation, hier ca. −1 %\n\nWichtig: Das ist nur ein Rechenbeispiel. Zinsen und Inflation ändern sich ständig.\n\nSpeichern für später und senden an jemanden, der sein Geld auf dem Konto liegen hat. 🔖\nWusstest du das? 👇\n\nBildung, keine Anlageberatung. Figur und Stimme sind KI-generiert.\n\n#inflation #realzins #sparen #kaufkraft #finanzbildung #boersenmathe #geldanlage #quantcodeai",
    "not_before": "2026-12-13T16:30:00Z"
+  },
+  {
+   "id": "post-aktie-ist",
+   "order": 460,
+   "type": "image",
+   "status": "pending",
+   "files": [
+    "docs/content/queue/staged-2026-12-10/post_aktie_ist.png"
+   ],
+   "caption": "Was kaufst du eigentlich, wenn du eine Aktie kaufst? 🧾\n\n1️⃣ Einen Anteil an einem Unternehmen, keine Garantie\n2️⃣ Meist Mitspracherecht auf der Hauptversammlung (Stammaktie)\n3️⃣ Eine mögliche Beteiligung am Gewinn: Dividende gibt es nicht automatisch\n\nDu trägst auch das Risiko: Der Kurs kann steigen und fallen.\n\nSpeichern für später und senden an jemanden, der sich fragt, was eine Aktie überhaupt ist. 🔖\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#aktien #boerse #finanzbildung #investieren #dividende #anfaenger #quantcodeai",
+   "not_before": "2026-12-14T09:45:00Z"
+  },
+  {
+   "id": "story-lexikon-orderbuch",
+   "order": 461,
+   "type": "story",
+   "status": "pending",
+   "files": [
+    "docs/content/queue/staged-2026-12-10/lexikon_orderbuch.png"
+   ],
+   "caption": "",
+   "not_before": "2026-12-15T12:05:00Z"
+  },
+  {
+   "id": "story-lexikon-sektor",
+   "order": 462,
+   "type": "story",
+   "status": "pending",
+   "files": [
+    "docs/content/queue/staged-2026-12-10/lexikon_sektor.png"
+   ],
+   "caption": "",
+   "not_before": "2026-12-16T12:05:00Z"
+  },
+  {
+   "id": "story-quiz-sektor-frage",
+   "order": 463,
+   "type": "story",
+   "status": "pending",
+   "files": [
+    "docs/content/queue/staged-2026-12-10/quiz_sektor_frage.png"
+   ],
+   "caption": "",
+   "not_before": "2026-12-16T15:15:00Z"
+  },
+  {
+   "id": "story-quiz-sektor-loesung",
+   "order": 464,
+   "type": "story",
+   "status": "pending",
+   "files": [
+    "docs/content/queue/staged-2026-12-10/quiz_sektor_loesung.png"
+   ],
+   "caption": "",
+   "not_before": "2026-12-16T18:20:00Z"
+  },
+  {
+   "id": "story-lexikon-short-squeeze",
+   "order": 465,
+   "type": "story",
+   "status": "pending",
+   "files": [
+    "docs/content/queue/staged-2026-12-10/lexikon_squeeze.png"
+   ],
+   "caption": "",
+   "not_before": "2026-12-17T12:05:00Z"
   }
  ]
 }
