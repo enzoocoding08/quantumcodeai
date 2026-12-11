@@ -5919,12 +5919,15 @@
       "id": "story-quiz-marge-loesung",
       "order": 422,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-05/quiz_marge_loesung.png"
       ],
       "caption": "",
-      "not_before": "2026-12-11T18:20:00Z"
+      "not_before": "2026-12-11T18:20:00Z",
+      "posted_at": "2026-12-11T18:24:59+00:00",
+      "media_id": "18149314672605808",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4049965180528177373"
     },
     {
       "id": "story-lexikon-vorzugsaktie",
