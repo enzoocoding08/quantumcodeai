@@ -52,3 +52,6 @@ python3 quantcode/social/queue_runner.py --max 8 --max-feed 1   # braucht IG_* E
 Standardformat ab 9.12.: Avatar-Reel (Tierfigur, siehe quantcode/reels/avatar/README.md) ca. alle 3 Tage, dazwischen Pexels-Reel/-Bild und Karten-Posts.
 
 Mindestens ~10 `pending` Items vorhalten. Formate mischen: Boersen-Lexikon-Story, Quiz (Frage + Aufloesung 3 h spaeter), Mythen-Check-Karussell, Pexels-Reel, 4:5-Bild, Konzept-Story.
+
+## Hinweis Pages-Deploy
+Haengt der Pages-Deploy (Status leer, Timeout), erscheinen neue Dateien nicht unter der Pages-URL und der Runner ueberspringt die Items. Dann: fehlgeschlagenen Lauf per `gh api -X POST repos/<owner>/<repo>/actions/runs/<id>/rerun-failed-jobs` neu starten oder mit einem neuen Commit einen frischen Build ausloesen.
