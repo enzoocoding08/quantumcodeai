@@ -6686,6 +6686,72 @@
    ],
    "caption": "10 Verluste in Folge: Wie viel Geld bleibt dir, wenn du pro Trade nur 1 % riskierst? 🎲\n\nRechenbeispiel (10.000 € Startkapital, 10 Verluste hintereinander):\n• 1 % Risiko pro Trade → ca. 9.044 € übrig\n• 10 % Risiko pro Trade → ca. 3.487 € übrig\n\nKleines Risiko pro Trade lässt dir mehr Luft, auch wenn es mal mehrere Verluste hintereinander gibt.\n\nWichtig: Das ist nur ein Rechenbeispiel, keine Garantie und keine Empfehlung.\n\nSpeichern für später und senden an jemanden, der gerade mit dem Handeln anfängt. 🔖\nWie viel würdest du riskieren? 👇\n\nBildung, keine Anlageberatung. Figur und Stimme sind KI-generiert.\n\n#risikomanagement #trading #boersenmathe #finanzbildung #investieren #verlust #aktien #quantcodeai",
    "not_before": "2026-12-13T16:30:00Z"
+  },
+  {
+   "id": "post-plan-3fragen",
+   "order": 477,
+   "type": "image",
+   "status": "pending",
+   "files": [
+    "docs/content/queue/staged-2026-12-12/post_plan.png"
+   ],
+   "caption": "Kauf nie aus dem Bauch: 3 Fragen, bevor du etwas kaufst. 🧭\n\n1️⃣ Warum? Schreib den Grund in einem Satz auf.\n2️⃣ Wie viel? Lege vorher fest, wie viel du höchstens verlieren darfst.\n3️⃣ Wann prüfen? Bei welchem Kurs oder Ereignis überprüfst du deine Entscheidung?\n\nEin Plan ist keine Garantie, aber er schützt vor Bauchentscheidungen.\n\nSpeichern für später und senden an jemanden, der gerade mit dem Investieren anfängt. 🔖\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#investieren #boerse #finanzbildung #anfaenger #plan #risikomanagement #aktien #quantcodeai",
+   "not_before": "2026-12-15T09:45:00Z"
+  },
+  {
+   "id": "story-lexikon-kbv",
+   "order": 478,
+   "type": "story",
+   "status": "pending",
+   "files": [
+    "docs/content/queue/staged-2026-12-12/lexikon_kbv.png"
+   ],
+   "caption": "",
+   "not_before": "2026-12-18T12:05:00Z"
+  },
+  {
+   "id": "story-lexikon-korrektur",
+   "order": 479,
+   "type": "story",
+   "status": "pending",
+   "files": [
+    "docs/content/queue/staged-2026-12-12/lexikon_korrektur.png"
+   ],
+   "caption": "",
+   "not_before": "2026-12-19T12:05:00Z"
+  },
+  {
+   "id": "story-quiz-korrektur-frage",
+   "order": 480,
+   "type": "story",
+   "status": "pending",
+   "files": [
+    "docs/content/queue/staged-2026-12-12/quiz_korrektur_frage.png"
+   ],
+   "caption": "",
+   "not_before": "2026-12-19T15:15:00Z"
+  },
+  {
+   "id": "story-quiz-korrektur-loesung",
+   "order": 481,
+   "type": "story",
+   "status": "pending",
+   "files": [
+    "docs/content/queue/staged-2026-12-12/quiz_korrektur_loesung.png"
+   ],
+   "caption": "",
+   "not_before": "2026-12-19T18:20:00Z"
+  },
+  {
+   "id": "story-lexikon-trailing-stop",
+   "order": 482,
+   "type": "story",
+   "status": "pending",
+   "files": [
+    "docs/content/queue/staged-2026-12-12/lexikon_trailing.png"
+   ],
+   "caption": "",
+   "not_before": "2026-12-20T12:05:00Z"
   }
  ]
 }
