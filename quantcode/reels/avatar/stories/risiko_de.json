@@ -1,0 +1,16 @@
+{
+  "name": "risiko1prozent_quant",
+  "lang": "de",
+  "character": "quant",
+  "handle": "@quantcode_ai",
+  "brand": "QuantCode AI",
+  "header": "BÖRSEN-MATHE · RISIKO",
+  "scenes": [
+    {"say": "10 Verluste in Folge: Wie viel Geld bleibt dir, wenn du pro Trade 1 % riskierst?", "say_as": "Zehn Verluste in Folge: Wie viel Geld bleibt dir, wenn du pro Trade ein Prozent riskierst?", "type": "title", "lines": [["10 VERLUSTE", "red"], ["IN FOLGE?", "white"]], "icon": "🎲", "mood": "wow", "gesture": "both", "accent": "red", "hit": "Verluste", "look": "spotlight"},
+    {"say": "Bei 1 % Risiko pro Trade bleiben von 10.000 Euro noch etwa 9.044 Euro.", "say_as": "Bei ein Prozent Risiko pro Trade bleiben von zehntausend Euro noch etwa neuntausendvierundvierzig Euro.", "type": "bars", "headline": "KONTOSTAND IM BEISPIEL", "bars": [{"label": "Start", "value": 10000, "display": "10.000 €", "color": "blue", "at": "10.000"}, {"label": "Nach 10 Verlusten", "value": 9044, "display": "≈ 9.044 €", "color": "mint", "at": "9.044"}], "note": "Rechenbeispiel · 1 % Risiko pro Trade", "mood": "explain", "gesture": "point", "accent": "blue", "look": "candles"},
+    {"say": "Bei 10 % Risiko pro Trade bleiben nach 10 Verlusten nur noch etwa 3.487 Euro.", "say_as": "Bei zehn Prozent Risiko pro Trade bleiben nach zehn Verlusten nur noch etwa dreitausendvierhundertsiebenundachtzig Euro.", "type": "number", "headline": "BEI 10 % RISIKO PRO TRADE", "from": 10000, "value": 3487, "prefix": "≈ ", "suffix": " €", "note": "Rechenbeispiel · 10 Verluste in Folge", "icon": "📉", "color": "red", "mood": "serious", "gesture": "both", "accent": "red", "at": "3.487", "look": "candles"},
+    {"say": "Kleines Risiko pro Trade lässt dir mehr Luft, auch wenn es mal mehrere Verluste hintereinander gibt.", "type": "list", "headline": "WARUM KLEINES RISIKO?", "items": [{"text": "Verluste kommen in Serien", "at": "Verluste"}, {"text": "Kleine Einsätze = mehr Luft", "at": "Luft,"}, {"text": "Das Konto bleibt im Spiel", "at": "hintereinander"}], "mood": "explain", "gesture": "point", "accent": "blue", "look": "spotlight"},
+    {"say": "Das ist nur ein Rechenbeispiel, keine Garantie und keine Empfehlung.", "type": "list", "headline": "WICHTIG", "items": [{"text": "Nur ein Rechenbeispiel", "at": "Rechenbeispiel,"}, {"text": "Keine Garantie", "at": "Garantie"}, {"text": "Keine Empfehlung", "at": "Empfehlung."}], "mood": "serious", "gesture": "point", "accent": "red", "look": "spotlight"},
+    {"say": "Speicher dir das ab und folge uns für mehr Börsen-Mathe.", "type": "outro", "title": ["MEHR BÖRSEN-", "MATHE?"], "question": "Wie viel würdest du riskieren? 👇", "disclaimer": "Bildung · Keine Anlageberatung", "mood": "happy", "gesture": "wave", "accent": "mint", "look": "skyline"}
+  ]
+}
