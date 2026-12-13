@@ -1,0 +1,16 @@
+{
+  "name": "gebuehren_quant",
+  "lang": "de",
+  "character": "quant",
+  "handle": "@quantcode_ai",
+  "brand": "QuantCode AI",
+  "header": "BÖRSEN-MATHE · GEBÜHREN",
+  "scenes": [
+    {"say": "1 % Gebühr klingt klein. Über 30 Jahre kostet es dich richtig viel.", "say_as": "Ein Prozent Gebühr klingt klein. Über dreißig Jahre kostet es dich richtig viel.", "type": "title", "lines": [["1 % GEBÜHR", "white"], ["PRO JAHR?", "red"]], "icon": "💸", "mood": "wow", "gesture": "both", "accent": "red", "hit": "richtig", "look": "spotlight"},
+    {"say": "Annahme: 10.000 Euro, 30 Jahre, 6 % Rendite vor Gebühren.", "say_as": "Annahme: zehntausend Euro, dreißig Jahre, sechs Prozent Rendite vor Gebühren.", "type": "list", "headline": "DAS RECHENBEISPIEL", "items": [{"text": "10.000 € Startbetrag", "at": "10.000"}, {"text": "30 Jahre Laufzeit", "at": "30"}, {"text": "6 % Rendite vor Gebühren", "at": "Rendite"}], "mood": "explain", "gesture": "point", "accent": "blue", "look": "spotlight"},
+    {"say": "Ohne Gebühr werden daraus etwa 57.400 Euro, mit 1 % Gebühr nur etwa 43.200 Euro.", "say_as": "Ohne Gebühr werden daraus etwa siebenundfünfzigtausendvierhundert Euro, mit einem Prozent Gebühr nur etwa dreiundvierzigtausendzweihundert Euro.", "type": "bars", "headline": "ENDBETRAG NACH 30 JAHREN", "bars": [{"label": "Ohne Gebühr", "value": 57400, "display": "≈ 57.400 €", "color": "mint", "at": "57.400"}, {"label": "Mit 1 % Gebühr", "value": 43200, "display": "≈ 43.200 €", "color": "red", "at": "43.200"}], "note": "Rechenbeispiel · vereinfacht", "mood": "explain", "gesture": "point", "accent": "blue", "look": "candles"},
+    {"say": "Der Unterschied: etwa 14.200 Euro, rund ein Viertel weniger.", "say_as": "Der Unterschied: etwa vierzehntausendzweihundert Euro, rund ein Viertel weniger.", "type": "number", "headline": "DER UNTERSCHIED", "from": 0, "value": 14200, "prefix": "≈ ", "suffix": " €", "note": "Rechenbeispiel · vereinfacht: 6 % − 1 % = 5 %", "icon": "📉", "color": "red", "mood": "serious", "gesture": "both", "accent": "red", "at": "14.200", "look": "candles"},
+    {"say": "Das ist ein vereinfachtes Rechenbeispiel: Echte Renditen schwanken, und Kosten sind je nach Produkt verschieden.", "type": "list", "headline": "WICHTIG", "items": [{"text": "Vereinfachte Rechnung", "at": "vereinfachtes"}, {"text": "Echte Renditen schwanken", "at": "schwanken,"}, {"text": "Kosten je Produkt verschieden", "at": "Kosten"}], "mood": "serious", "gesture": "point", "accent": "red", "look": "spotlight"},
+    {"say": "Speicher dir das ab und folge uns für mehr Börsen-Mathe.", "type": "outro", "title": ["MEHR BÖRSEN-", "MATHE?"], "question": "Kennst du deine Kosten? 👇", "disclaimer": "Bildung · Keine Anlageberatung", "mood": "happy", "gesture": "wave", "accent": "mint", "look": "skyline"}
+  ]
+}
