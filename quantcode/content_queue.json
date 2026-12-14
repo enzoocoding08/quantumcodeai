@@ -6242,12 +6242,15 @@
       "id": "story-quiz-bluechip-frage",
       "order": 444,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-08/quiz_bluechip_frage.png"
       ],
       "caption": "",
-      "not_before": "2026-12-14T15:15:00Z"
+      "not_before": "2026-12-14T15:15:00Z",
+      "posted_at": "2026-12-14T15:22:41+00:00",
+      "media_id": "18031655777949244",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4052047747843361185"
     },
     {
       "id": "story-quiz-bluechip-loesung",
