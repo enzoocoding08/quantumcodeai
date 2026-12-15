@@ -6946,6 +6946,17 @@
       "posted_at": "2026-12-14T18:16:02+00:00",
       "media_id": "18141801583745678",
       "permalink": "https://www.instagram.com/stories/quantcode_ai/4052135008785843564"
+    },
+    {
+      "id": "reel-buffett-en",
+      "order": 495,
+      "type": "reel",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-15/buffett-en-reel.mp4"
+      ],
+      "caption": "Warren Buffett (1930–2026): the investing lessons in under 2 minutes.\n\n1. Start early\n2. Be patient\n3. Understand, then buy\n\nSave it and send it to someone who is just starting to invest. 🔖\n\nEducation only, not investment advice.\n\n#warrenbuffett #berkshirehathaway #investing #valueinvesting #finance #quantcodeai",
+      "not_before": "2026-12-15T00:25:00Z"
     }
   ]
 }
