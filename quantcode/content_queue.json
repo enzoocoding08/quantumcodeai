@@ -6490,12 +6490,15 @@
       "id": "story-lexikon-orderbuch",
       "order": 461,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-10/lexikon_orderbuch.png"
       ],
       "caption": "",
-      "not_before": "2026-12-15T12:05:00Z"
+      "not_before": "2026-12-15T12:05:00Z",
+      "posted_at": "2026-12-15T15:03:17+00:00",
+      "media_id": "18167663314499747",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4052762763747203098"
     },
     {
       "id": "story-lexikon-sektor",
