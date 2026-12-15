@@ -7037,6 +7037,18 @@
       ],
       "caption": "Warum du nach dem Kauf sofort leicht im Minus startest 👇\n\nAn der Boerse gibt es zwei Preise: Geld (hoechstes Kaufgebot) und Brief (niedrigster Verkaufspreis). Die Differenz ist der Spread.\n\nBeispiel (erfundene Zahlen): Geld 99,90 €, Brief 100,10 € → Spread 0,20 € (ca. 0,2 %).\n\n1. Du kaufst zum Brief, verkaufst zum Geld.\n2. Kaufen und sofort verkaufen kostet dich den Spread.\n3. Enger Spread = viel Handel, weiter Spread = teurer.\n\nSpeichern fuer spaeter und senden an jemanden, der gerade sein erstes Depot eroeffnet. 🔖\nKanntest du den Spread schon? 👇\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#spread #boerse #finanzbildung #investieren #aktien #etf #anfaenger #quantcodeai",
       "not_before": "2026-12-17T09:45:00Z"
+    },
+    {
+      "id": "story-trading-update-2026-12-15",
+      "order": 501,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-15/quantcode-ai-trading-update-2026-12-15.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-15T18:12:00Z",
+      "valid_until": "2026-12-15T23:00:00Z"
     }
   ]
 }
