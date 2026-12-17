@@ -7236,37 +7236,46 @@
       "id": "story-msft-2026-12-17",
       "order": 515,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-17/msft_2026-12-17.png"
       ],
       "caption": "",
       "not_before": "2026-12-17T07:12:00Z",
-      "valid_until": "2026-12-17T21:00:00Z"
+      "valid_until": "2026-12-17T21:00:00Z",
+      "posted_at": "2026-12-17T07:14:06+00:00",
+      "media_id": "18108921857392436",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4053976159880604777"
     },
     {
       "id": "story-nvda-2026-12-17",
       "order": 516,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-17/nvda_2026-12-17.png"
       ],
       "caption": "",
       "not_before": "2026-12-17T07:13:00Z",
-      "valid_until": "2026-12-17T21:00:00Z"
+      "valid_until": "2026-12-17T21:00:00Z",
+      "posted_at": "2026-12-17T07:14:16+00:00",
+      "media_id": "18114091748574996",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4053976253664943036"
     },
     {
       "id": "story-googl-2026-12-17",
       "order": 517,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-17/googl_2026-12-17.png"
       ],
       "caption": "",
       "not_before": "2026-12-17T07:14:00Z",
-      "valid_until": "2026-12-17T21:00:00Z"
+      "valid_until": "2026-12-17T21:00:00Z",
+      "posted_at": "2026-12-17T07:15:15+00:00",
+      "media_id": "18130571188954335",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4053976754087358972"
     }
   ]
 }
