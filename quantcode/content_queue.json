@@ -7149,12 +7149,15 @@
       "id": "story-quiz-diversifikation-loesung",
       "order": 507,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-16/quiz_div_loesung.png"
       ],
       "caption": "",
-      "not_before": "2026-12-17T18:20:00Z"
+      "not_before": "2026-12-17T18:20:00Z",
+      "posted_at": "2026-12-17T18:22:47+00:00",
+      "media_id": "18115627334247386",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4054312729599204415"
     },
     {
       "id": "post-zinseszins",
