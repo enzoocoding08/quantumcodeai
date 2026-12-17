@@ -7135,12 +7135,15 @@
       "id": "story-quiz-diversifikation-frage",
       "order": 506,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-16/quiz_div_frage.png"
       ],
       "caption": "",
-      "not_before": "2026-12-17T15:15:00Z"
+      "not_before": "2026-12-17T15:15:00Z",
+      "posted_at": "2026-12-17T15:20:53+00:00",
+      "media_id": "18514943203098902",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4054221168772958193"
     },
     {
       "id": "story-quiz-diversifikation-loesung",
