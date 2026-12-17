@@ -1,0 +1,16 @@
+{
+  "name": "notgroschen_quant",
+  "lang": "de",
+  "character": "quant",
+  "handle": "@quantcode_ai",
+  "brand": "QuantCode AI",
+  "header": "GELD-BASICS · NOTGROSCHEN",
+  "scenes": [
+    {"say": "Bevor du an der Börse startest: Hast du einen Notgroschen?", "type": "title", "lines": [["ERST DER", "white"], ["NOTGROSCHEN?", "gold"]], "icon": "🛟", "mood": "wow", "gesture": "both", "accent": "gold", "hit": "Notgroschen", "look": "spotlight"},
+    {"say": "Eine gängige Faustregel: drei bis sechs Monatsausgaben als Reserve, schnell verfügbar.", "type": "list", "headline": "DIE FAUSTREGEL", "items": [{"text": "3 bis 6 Monatsausgaben", "at": "drei"}, {"text": "Schnell verfügbar", "at": "schnell"}, {"text": "Nicht an der Börse", "at": "Reserve,"}], "mood": "explain", "gesture": "point", "accent": "blue", "look": "spotlight"},
+    {"say": "Beispiel mit erfundenen Zahlen: Bei 2.000 Euro Ausgaben im Monat wären das 6.000 bis 12.000 Euro.", "say_as": "Beispiel mit erfundenen Zahlen: Bei zweitausend Euro Ausgaben im Monat wären das sechstausend bis zwölftausend Euro.", "type": "bars", "headline": "BEISPIEL: 2.000 € AUSGABEN/MONAT", "bars": [{"label": "3 Monate", "value": 6000, "display": "6.000 €", "color": "mint", "at": "6.000"}, {"label": "6 Monate", "value": 12000, "display": "12.000 €", "color": "mint", "at": "12.000"}], "note": "Rechenbeispiel · erfundene Zahlen", "mood": "explain", "gesture": "point", "accent": "blue", "look": "candles"},
+    {"say": "Warum das wichtig ist: Ohne Puffer musst du bei einer Reparatur oder Jobverlust vielleicht Aktien verkaufen, genau wenn sie im Minus sind.", "type": "list", "headline": "WARUM EIN PUFFER?", "items": [{"text": "Reparatur oder Jobverlust", "at": "Reparatur"}, {"text": "Kein Zwang zum Verkauf", "at": "Aktien"}, {"text": "Ruhe bei Kursschwankungen", "at": "Minus"}], "mood": "serious", "gesture": "point", "accent": "red", "look": "spotlight"},
+    {"say": "Das ist eine Faustregel und passt nicht für jeden gleich. Keine Anlageberatung.", "type": "list", "headline": "WICHTIG", "items": [{"text": "Faustregel, kein Gesetz", "at": "Faustregel"}, {"text": "Jede Lage ist anders", "at": "jeden"}, {"text": "Keine Anlageberatung", "at": "Anlageberatung"}], "mood": "serious", "gesture": "point", "accent": "red", "look": "spotlight"},
+    {"say": "Speicher dir das ab und folge uns für mehr Geld-Basics.", "type": "outro", "title": ["MEHR GELD-", "BASICS?"], "question": "Hast du schon einen Puffer? 👇", "disclaimer": "Bildung · Keine Anlageberatung", "mood": "happy", "gesture": "wave", "accent": "mint", "look": "skyline"}
+  ]
+}
