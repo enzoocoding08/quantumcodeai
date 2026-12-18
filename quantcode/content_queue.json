@@ -6738,12 +6738,15 @@
       "id": "story-lexikon-kbv",
       "order": 478,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-12/lexikon_kbv.png"
       ],
       "caption": "",
-      "not_before": "2026-12-18T12:05:00Z"
+      "not_before": "2026-12-18T12:05:00Z",
+      "posted_at": "2026-12-18T15:03:21+00:00",
+      "media_id": "18029745695867680",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4054937125703215780"
     },
     {
       "id": "story-lexikon-korrektur",
