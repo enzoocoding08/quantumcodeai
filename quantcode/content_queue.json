@@ -7180,12 +7180,15 @@
       "id": "story-lexikon-dividende",
       "order": 509,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-16/lexikon_dividende.png"
       ],
       "caption": "",
-      "not_before": "2026-12-18T15:15:00Z"
+      "not_before": "2026-12-18T15:15:00Z",
+      "posted_at": "2026-12-18T15:15:22+00:00",
+      "media_id": "18037058516856776",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4054943160300778015"
     },
     {
       "id": "post-anfaengerfehler",
