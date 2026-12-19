@@ -7308,12 +7308,15 @@
       "id": "reel-avatar-notgroschen-quant",
       "order": 518,
       "type": "reel",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/avatar-2026-12-17/notgroschen-quant-reel.mp4"
       ],
       "caption": "Bevor du an der Börse startest: Hast du einen Notgroschen? 🛟\n\nEine gängige Faustregel: drei bis sechs Monatsausgaben als Reserve, schnell verfügbar und nicht an der Börse. Beispiel mit erfundenen Zahlen: Bei 2.000 € Ausgaben im Monat wären das 6.000 bis 12.000 €.\n\nOhne Puffer musst du bei einer Reparatur oder einem Jobverlust vielleicht Aktien verkaufen, genau wenn sie im Minus sind. Das ist eine Faustregel und passt nicht für jeden gleich.\n\nSpeichern für später und senden an jemanden, der gerade mit dem Investieren anfängt. 🔖\n\nBildung, keine Anlageberatung. Figur und Stimme sind KI-generiert.\n\n#notgroschen #finanzbildung #investieren #geldtipps #boerse #anfaenger #quantcodeai",
-      "not_before": "2026-12-19T16:30:00Z"
+      "not_before": "2026-12-19T16:30:00Z",
+      "posted_at": "2026-12-19T18:08:23+00:00",
+      "media_id": "17911503954603059",
+      "permalink": "https://www.instagram.com/reel/DhI73B-h3Pb/"
     },
     {
       "id": "story-trading-update-2026-12-17",
