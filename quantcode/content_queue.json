@@ -6752,23 +6752,29 @@
       "id": "story-lexikon-korrektur",
       "order": 479,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-12/lexikon_korrektur.png"
       ],
       "caption": "",
-      "not_before": "2026-12-19T12:05:00Z"
+      "not_before": "2026-12-19T12:05:00Z",
+      "posted_at": "2026-12-19T15:03:17+00:00",
+      "media_id": "18040513523902535",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4055661860649036969"
     },
     {
       "id": "story-quiz-korrektur-frage",
       "order": 480,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-12/quiz_korrektur_frage.png"
       ],
       "caption": "",
-      "not_before": "2026-12-19T15:15:00Z"
+      "not_before": "2026-12-19T15:15:00Z",
+      "posted_at": "2026-12-19T15:15:42+00:00",
+      "media_id": "18033315752873387",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4055668114700169061"
     },
     {
       "id": "story-quiz-korrektur-loesung",
