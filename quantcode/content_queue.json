@@ -6780,12 +6780,15 @@
       "id": "story-quiz-korrektur-loesung",
       "order": 481,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-12/quiz_korrektur_loesung.png"
       ],
       "caption": "",
-      "not_before": "2026-12-19T18:20:00Z"
+      "not_before": "2026-12-19T18:20:00Z",
+      "posted_at": "2026-12-19T18:21:26+00:00",
+      "media_id": "18121823690012450",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4055761575059490721"
     },
     {
       "id": "story-lexikon-trailing-stop",
@@ -7551,13 +7554,16 @@
       "id": "story-trading-update-2026-12-19",
       "order": 536,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-19/quantcode-ai-trading-update-2026-12-19.png"
       ],
       "caption": "",
       "not_before": "2026-12-19T18:06:00Z",
-      "valid_until": "2026-12-19T23:00:00Z"
+      "valid_until": "2026-12-19T23:00:00Z",
+      "posted_at": "2026-12-19T18:12:02+00:00",
+      "media_id": "18116359964090332",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4055756873194584346"
     }
   ]
 }
