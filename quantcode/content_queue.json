@@ -7480,13 +7480,16 @@
       "id": "story-nflx-2026-12-19",
       "order": 532,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-19/nflx_2026-12-19.png"
       ],
       "caption": "",
       "not_before": "2026-12-19T07:06:00Z",
-      "valid_until": "2026-12-19T21:00:00Z"
+      "valid_until": "2026-12-19T21:00:00Z",
+      "posted_at": "2026-12-19T07:11:59+00:00",
+      "media_id": "18123337873770744",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4055424648011136770"
     },
     {
       "id": "story-dis-2026-12-19",
@@ -7498,31 +7501,39 @@
       ],
       "caption": "",
       "not_before": "2026-12-19T07:06:00Z",
-      "valid_until": "2026-12-19T21:00:00Z"
+      "valid_until": "2026-12-19T21:00:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media_publish: {'message': 'The requested resource does not exist', 'type': 'OAuthException', 'code': 24, 'error_subcode': 2207006, 'is_transient': False, 'error_user_title': 'Media Not Found', 'error_user_msg': 'The media with 18,121,109,438,128,623 cannot be "
     },
     {
       "id": "story-crm-2026-12-19",
       "order": 534,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-19/crm_2026-12-19.png"
       ],
       "caption": "",
       "not_before": "2026-12-19T07:06:00Z",
-      "valid_until": "2026-12-19T21:00:00Z"
+      "valid_until": "2026-12-19T21:00:00Z",
+      "posted_at": "2026-12-19T07:12:17+00:00",
+      "media_id": "18658528024012447",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4055424805264719584"
     },
     {
       "id": "story-lly-2026-12-19",
       "order": 535,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-19/lly_2026-12-19.png"
       ],
       "caption": "",
       "not_before": "2026-12-19T07:06:00Z",
-      "valid_until": "2026-12-19T21:00:00Z"
+      "valid_until": "2026-12-19T21:00:00Z",
+      "posted_at": "2026-12-19T07:12:28+00:00",
+      "media_id": "17921111844491729",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4055424901103869846"
     }
   ]
 }
