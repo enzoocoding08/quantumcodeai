@@ -7630,6 +7630,94 @@
       "posted_at": "2026-12-20T07:12:10+00:00",
       "media_id": "18014402588922095",
       "permalink": "https://www.instagram.com/stories/quantcode_ai/4056149531695646280"
+    },
+    {
+      "id": "story-lexikon-takeprofit",
+      "order": 541,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-20/lexikon_takeprofit.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-20T18:20:00Z"
+    },
+    {
+      "id": "story-lexikon-support-widerstand",
+      "order": 542,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-20/lexikon_support.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-21T15:15:00Z"
+    },
+    {
+      "id": "story-lexikon-moving-average",
+      "order": 543,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-20/lexikon_gd.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-22T15:15:00Z"
+    },
+    {
+      "id": "post-trendarten",
+      "order": 544,
+      "type": "image",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-20/post_trendarten.png"
+      ],
+      "caption": "3 Trendarten, die du erkennen solltest 📈\n\n1️⃣ Aufwärtstrend: höhere Hochs und höhere Tiefs\n2️⃣ Abwärtstrend: tiefere Hochs und tiefere Tiefs\n3️⃣ Seitwärtstrend: der Kurs pendelt in einer Spanne\n\nWelchen Trend siehst du gerade am häufigsten? 👇\n\n💾 Speichern für später\n📩 Schick es jemandem, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #anfänger #aktien #finanzbildung #investieren #quantcodeai",
+      "not_before": "2026-12-24T09:45:00Z"
+    },
+    {
+      "id": "story-lexikon-vix",
+      "order": 545,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-20/lexikon_vix.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-24T15:15:00Z"
+    },
+    {
+      "id": "post-gewinne-mitnehmen",
+      "order": 546,
+      "type": "image",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-20/post_gewinne.png"
+      ],
+      "caption": "Gewinne mitnehmen: 3 gängige Ansätze 🎯\n\n1️⃣ Festes Ziel (Take-Profit)\n2️⃣ Nachziehender Stop (Trailing-Stop)\n3️⃣ Teilverkauf: einen Teil verkaufen, den Rest laufen lassen\n\nKein Ansatz ist immer richtig. Welchen nutzt du? 👇\n\n💾 Speichern für später\n📩 Schick es jemandem, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #anfänger #aktien #finanzbildung #investieren #quantcodeai",
+      "not_before": "2026-12-25T09:45:00Z"
+    },
+    {
+      "id": "story-quiz-widerstand-frage",
+      "order": 547,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-20/quiz_widerstand_frage.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-25T12:05:00Z"
+    },
+    {
+      "id": "story-quiz-widerstand-loesung",
+      "order": 548,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-20/quiz_widerstand_loesung.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-25T15:15:00Z"
     }
   ]
 }
