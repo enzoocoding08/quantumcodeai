@@ -7635,12 +7635,15 @@
       "id": "story-lexikon-takeprofit",
       "order": 541,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-20/lexikon_takeprofit.png"
       ],
       "caption": "",
-      "not_before": "2026-12-20T18:20:00Z"
+      "not_before": "2026-12-20T18:20:00Z",
+      "posted_at": "2026-12-20T18:21:46+00:00",
+      "media_id": "18129078760939585",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4056486536724273090"
     },
     {
       "id": "story-lexikon-support-widerstand",
@@ -7723,13 +7726,16 @@
       "id": "story-trading-update-2026-12-20",
       "order": 549,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-20/quantcode-ai-trading-update-2026-12-20.png"
       ],
       "caption": "",
       "not_before": "2026-12-20T18:06:00Z",
-      "valid_until": "2026-12-20T23:00:00Z"
+      "valid_until": "2026-12-20T23:00:00Z",
+      "posted_at": "2026-12-20T18:10:58+00:00",
+      "media_id": "17924256231467335",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4056481114352825375"
     }
   ]
 }
