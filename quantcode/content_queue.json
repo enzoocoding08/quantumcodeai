@@ -7655,12 +7655,15 @@
       "id": "story-lexikon-support-widerstand",
       "order": 542,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-20/lexikon_support.png"
       ],
       "caption": "",
-      "not_before": "2026-12-21T15:15:00Z"
+      "not_before": "2026-12-21T15:15:00Z",
+      "posted_at": "2026-12-21T15:15:41+00:00",
+      "media_id": "18092718002325286",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4057117646089368080"
     },
     {
       "id": "story-lexikon-moving-average",
