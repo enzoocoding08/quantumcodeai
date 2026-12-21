@@ -7741,49 +7741,61 @@
       "id": "story-ma-2026-12-21",
       "order": 550,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-21/ma_2026-12-21.png"
       ],
       "caption": "",
       "not_before": "2026-12-21T07:06:00Z",
-      "valid_until": "2026-12-21T21:00:00Z"
+      "valid_until": "2026-12-21T21:00:00Z",
+      "posted_at": "2026-12-21T07:11:54+00:00",
+      "media_id": "18118498541147363",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4056874153143542390"
     },
     {
       "id": "story-wmt-2026-12-21",
       "order": 551,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-21/wmt_2026-12-21.png"
       ],
       "caption": "",
       "not_before": "2026-12-21T07:06:00Z",
-      "valid_until": "2026-12-21T21:00:00Z"
+      "valid_until": "2026-12-21T21:00:00Z",
+      "posted_at": "2026-12-21T07:12:07+00:00",
+      "media_id": "17923136070498040",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4056874254797117956"
     },
     {
       "id": "story-hd-2026-12-21",
       "order": 552,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-21/hd_2026-12-21.png"
       ],
       "caption": "",
       "not_before": "2026-12-21T07:06:00Z",
-      "valid_until": "2026-12-21T21:00:00Z"
+      "valid_until": "2026-12-21T21:00:00Z",
+      "posted_at": "2026-12-21T07:12:17+00:00",
+      "media_id": "18444907228180436",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4056874357934367298"
     },
     {
       "id": "story-mcd-2026-12-21",
       "order": 553,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-21/mcd_2026-12-21.png"
       ],
       "caption": "",
       "not_before": "2026-12-21T07:06:00Z",
-      "valid_until": "2026-12-21T21:00:00Z"
+      "valid_until": "2026-12-21T21:00:00Z",
+      "posted_at": "2026-12-21T07:12:29+00:00",
+      "media_id": "18129829477939771",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4056874446065321789"
     }
   ]
 }
