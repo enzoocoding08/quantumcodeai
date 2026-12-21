@@ -7220,12 +7220,15 @@
       "id": "story-lexikon-etf",
       "order": 511,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-16/lexikon_etf.png"
       ],
       "caption": "",
-      "not_before": "2026-12-21T12:05:00Z"
+      "not_before": "2026-12-21T12:05:00Z",
+      "posted_at": "2026-12-21T13:33:37+00:00",
+      "media_id": "17986978364912713",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4057066275737794161"
     },
     {
       "id": "story-lexikon-volatilitaet",
