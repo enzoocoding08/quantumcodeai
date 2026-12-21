@@ -7736,6 +7736,54 @@
       "posted_at": "2026-12-20T18:10:58+00:00",
       "media_id": "17924256231467335",
       "permalink": "https://www.instagram.com/stories/quantcode_ai/4056481114352825375"
+    },
+    {
+      "id": "story-ma-2026-12-21",
+      "order": 550,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-21/ma_2026-12-21.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-21T07:06:00Z",
+      "valid_until": "2026-12-21T21:00:00Z"
+    },
+    {
+      "id": "story-wmt-2026-12-21",
+      "order": 551,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-21/wmt_2026-12-21.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-21T07:06:00Z",
+      "valid_until": "2026-12-21T21:00:00Z"
+    },
+    {
+      "id": "story-hd-2026-12-21",
+      "order": 552,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-21/hd_2026-12-21.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-21T07:06:00Z",
+      "valid_until": "2026-12-21T21:00:00Z"
+    },
+    {
+      "id": "story-mcd-2026-12-21",
+      "order": 553,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-21/mcd_2026-12-21.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-21T07:06:00Z",
+      "valid_until": "2026-12-21T21:00:00Z"
     }
   ]
 }
