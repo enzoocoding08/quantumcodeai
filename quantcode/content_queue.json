@@ -7816,6 +7816,18 @@
       ],
       "caption": "Bevor du kaufst: Weißt du schon, wann du wieder aussteigst? 🚪\n\nDrei Preise legt man am besten vorher fest: Einstieg, Verlustgrenze (Stop-Loss) und Gewinnziel (Take-Profit). Beispiel mit erfundenen Zahlen: Kauf bei 100 €, Stop bei 95 €, Ziel bei 110 €. Du riskierst 5 € für die Chance auf 10 €, das Chance-Risiko-Verhältnis (CRV) wäre 2 zu 1.\n\nWichtig: Ein Stop ist keine Garantie. Bei großen Kurssprüngen kann der Verkauf zu einem schlechteren Preis erfolgen.\n\nSpeichern für später und senden an jemanden, der gerade startet. 🔖\n\nBildung, keine Anlageberatung. Figur und Stimme sind KI-generiert.\n\n#risikomanagement #stoploss #finanzbildung #investieren #boerse #anfaenger #quantcodeai",
       "not_before": "2026-12-26T09:45:00Z"
+    },
+    {
+      "id": "story-trading-update-2026-12-21",
+      "order": 555,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-21/quantcode-ai-trading-update-2026-12-21.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-21T18:10:00Z",
+      "valid_until": "2026-12-21T23:00:00Z"
     }
   ]
 }
