@@ -1,0 +1,16 @@
+{
+  "name": "ausstiegsplan_quant",
+  "lang": "de",
+  "character": "quant",
+  "handle": "@quantcode_ai",
+  "brand": "QuantCode AI",
+  "header": "RISIKO · AUSSTIEGSPLAN",
+  "scenes": [
+    {"say": "Bevor du einsteigst: Weißt du schon, wann du wieder aussteigst?", "type": "title", "lines": [["DEIN", "white"], ["AUSSTIEGSPLAN?", "gold"]], "icon": "🚪", "mood": "wow", "gesture": "both", "accent": "gold", "hit": "aussteigst", "look": "spotlight"},
+    {"say": "Drei Dinge legst du am besten vorher fest: den Einstieg, die Verlustgrenze und das Gewinnziel.", "type": "list", "headline": "DREI PREISE VORHER", "items": [{"text": "Einstieg", "at": "Einstieg,"}, {"text": "Verlustgrenze (Stop-Loss)", "at": "Verlustgrenze"}, {"text": "Gewinnziel (Take-Profit)", "at": "Gewinnziel"}], "mood": "explain", "gesture": "point", "accent": "blue", "look": "spotlight"},
+    {"say": "Beispiel mit erfundenen Zahlen: Kauf bei 100 Euro, Stop bei 95, Ziel bei 110. Du riskierst 5 Euro für die Chance auf 10.", "say_as": "Beispiel mit erfundenen Zahlen: Kauf bei hundert Euro, Stop bei fünfundneunzig, Ziel bei hundertzehn. Du riskierst fünf Euro für die Chance auf zehn.", "type": "bars", "headline": "BEISPIEL: KAUF BEI 100 €", "bars": [{"label": "Risiko", "value": 5, "display": "5 €", "color": "red", "at": "fünf"}, {"label": "Chance", "value": 10, "display": "10 €", "color": "mint", "at": "zehn."}], "note": "Rechenbeispiel · erfundene Zahlen", "mood": "explain", "gesture": "point", "accent": "blue", "look": "candles"},
+    {"say": "Das Verhältnis von Chance zu Risiko nennt man CRV. Hier ist es zwei zu eins.", "say_as": "Das Verhältnis von Chance zu Risiko nennt man Zeerfau. Hier ist es zwei zu eins.", "type": "list", "headline": "DAS CRV", "items": [{"text": "Chance geteilt durch Risiko", "at": "Verhältnis"}, {"text": "Hier: 10 € zu 5 € = 2 zu 1", "at": "zwei"}, {"text": "Vorher festlegen, nicht im Stress", "at": "Hier"}], "mood": "explain", "gesture": "point", "accent": "mint", "look": "spotlight"},
+    {"say": "Wichtig: Ein Stop ist keine Garantie. Bei großen Kurssprüngen kann der Verkauf schlechter ausfallen. Keine Anlageberatung.", "type": "list", "headline": "WICHTIG", "items": [{"text": "Stop ist keine Garantie", "at": "Stop"}, {"text": "Kurssprünge sind möglich", "at": "Kurssprüngen"}, {"text": "Keine Anlageberatung", "at": "Anlageberatung"}], "mood": "serious", "gesture": "point", "accent": "red", "look": "spotlight"},
+    {"say": "Speicher dir das ab und folge uns für mehr Risiko-Basics.", "type": "outro", "title": ["MEHR RISIKO-", "BASICS?"], "question": "Hast du einen Plan? 👇", "disclaimer": "Bildung · Keine Anlageberatung", "mood": "happy", "gesture": "wave", "accent": "mint", "look": "skyline"}
+  ]
+}
