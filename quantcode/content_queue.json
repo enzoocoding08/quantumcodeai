@@ -7423,12 +7423,15 @@
       "id": "post-1prozent-v2",
       "order": 525,
       "type": "image",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-18/post_1prozent.png"
       ],
       "caption": "Die 1-%-Regel: Wie viel darfst du pro Trade riskieren? 🧮\n\nBeispiel mit erfundenen Zahlen: Konto 10.000 €, maximaler Verlust 1 % = 100 €. Liegt der Stop 5 % unter dem Einstieg, ergibt das eine Position von 2.000 €.\n\nErst den Verlust festlegen, dann die Größe rechnen.\n\n💾 Speichern für später\n📩 Schick es jemandem, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #anfänger #aktien #finanzbildung #investieren #quantcodeai",
-      "not_before": "2026-12-22T09:45:00Z"
+      "not_before": "2026-12-22T09:45:00Z",
+      "posted_at": "2026-12-22T10:44:46+00:00",
+      "media_id": "18067705619798915",
+      "permalink": "https://www.instagram.com/p/DhP3itHFd6r/"
     },
     {
       "id": "post-3fragen-kauf",
