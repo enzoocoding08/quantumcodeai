@@ -7234,12 +7234,15 @@
       "id": "story-lexikon-volatilitaet",
       "order": 512,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-16/lexikon_volatilitaet.png"
       ],
       "caption": "",
-      "not_before": "2026-12-22T12:05:00Z"
+      "not_before": "2026-12-22T12:05:00Z",
+      "posted_at": "2026-12-22T13:33:49+00:00",
+      "media_id": "18134433031894759",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4057791167576004046"
     },
     {
       "id": "story-trading-update-2026-12-16",
