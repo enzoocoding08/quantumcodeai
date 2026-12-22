@@ -7675,12 +7675,15 @@
       "id": "story-lexikon-moving-average",
       "order": 543,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-20/lexikon_gd.png"
       ],
       "caption": "",
-      "not_before": "2026-12-22T15:15:00Z"
+      "not_before": "2026-12-22T15:15:00Z",
+      "posted_at": "2026-12-22T15:16:02+00:00",
+      "media_id": "18236254939328384",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4057842613398869835"
     },
     {
       "id": "post-trendarten",
