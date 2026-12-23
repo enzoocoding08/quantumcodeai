@@ -7454,12 +7454,15 @@
       "id": "story-lexikon-marktkap-v2",
       "order": 527,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-18/lexikon_marktkap.png"
       ],
       "caption": "",
-      "not_before": "2026-12-23T12:05:00Z"
+      "not_before": "2026-12-23T12:05:00Z",
+      "posted_at": "2026-12-23T13:33:36+00:00",
+      "media_id": "18514646974103525",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4058515831151238847"
     },
     {
       "id": "story-quiz-marktkap-frage",
