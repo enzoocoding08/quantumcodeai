@@ -7468,12 +7468,15 @@
       "id": "story-quiz-marktkap-frage",
       "order": 528,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-18/quiz_marktkap_frage.png"
       ],
       "caption": "",
-      "not_before": "2026-12-23T15:15:00Z"
+      "not_before": "2026-12-23T15:15:00Z",
+      "posted_at": "2026-12-23T15:16:24+00:00",
+      "media_id": "18041395520883009",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4058567572370823154"
     },
     {
       "id": "story-quiz-marktkap-loesung",
