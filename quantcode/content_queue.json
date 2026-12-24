@@ -7496,12 +7496,15 @@
       "id": "story-lexikon-stoploss-v2",
       "order": 530,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-18/lexikon_stoploss.png"
       ],
       "caption": "",
-      "not_before": "2026-12-24T12:05:00Z"
+      "not_before": "2026-12-24T12:05:00Z",
+      "posted_at": "2026-12-24T15:03:21+00:00",
+      "media_id": "18137459909481921",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4059285774587960642"
     },
     {
       "id": "story-trading-update-2026-12-18",
