@@ -7718,12 +7718,15 @@
       "id": "story-lexikon-vix",
       "order": 545,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-20/lexikon_vix.png"
       ],
       "caption": "",
-      "not_before": "2026-12-24T15:15:00Z"
+      "not_before": "2026-12-24T15:15:00Z",
+      "posted_at": "2026-12-24T15:15:37+00:00",
+      "media_id": "18157739929551067",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4059291956304495497"
     },
     {
       "id": "post-gewinne-mitnehmen",
