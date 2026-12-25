@@ -7760,12 +7760,15 @@
       "id": "story-quiz-widerstand-loesung",
       "order": 548,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-20/quiz_widerstand_loesung.png"
       ],
       "caption": "",
-      "not_before": "2026-12-25T18:20:00Z"
+      "not_before": "2026-12-25T18:20:00Z",
+      "posted_at": "2026-12-25T18:21:08+00:00",
+      "media_id": "17988682371066814",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4060110105169615968"
     },
     {
       "id": "story-trading-update-2026-12-20",
@@ -8256,13 +8259,16 @@
       "id": "story-trading-update-2026-12-25",
       "order": 584,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-25/quantcode-ai-trading-update-2026-12-25.png"
       ],
       "caption": "",
       "not_before": "2026-12-25T18:12:00Z",
-      "valid_until": "2026-12-25T23:00:00Z"
+      "valid_until": "2026-12-25T23:00:00Z",
+      "posted_at": "2026-12-25T18:13:10+00:00",
+      "media_id": "17948428443091933",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4060106083803975389"
     }
   ]
 }
