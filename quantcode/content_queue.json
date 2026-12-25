@@ -7746,12 +7746,15 @@
       "id": "story-quiz-widerstand-frage",
       "order": 547,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-20/quiz_widerstand_frage.png"
       ],
       "caption": "",
-      "not_before": "2026-12-25T12:05:00Z"
+      "not_before": "2026-12-25T12:05:00Z",
+      "posted_at": "2026-12-25T15:03:55+00:00",
+      "media_id": "18185915182437131",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4060010836798064168"
     },
     {
       "id": "story-quiz-widerstand-loesung",
@@ -7762,7 +7765,7 @@
         "docs/content/queue/staged-2026-12-20/quiz_widerstand_loesung.png"
       ],
       "caption": "",
-      "not_before": "2026-12-25T15:15:00Z"
+      "not_before": "2026-12-25T18:20:00Z"
     },
     {
       "id": "story-trading-update-2026-12-20",
