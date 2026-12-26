@@ -8013,12 +8013,15 @@
       "id": "story-lexikon-rsi",
       "order": 565,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-23/lexikon_rsi.png"
       ],
       "caption": "",
-      "not_before": "2026-12-26T12:05:00Z"
+      "not_before": "2026-12-26T12:05:00Z",
+      "posted_at": "2026-12-26T15:04:01+00:00",
+      "media_id": "18004530380823402",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4060735665754695102"
     },
     {
       "id": "story-quiz-rsi-frage",
@@ -8332,6 +8335,105 @@
       "posted_at": "2026-12-26T07:21:46+00:00",
       "media_id": "17922386418261190",
       "permalink": "https://www.instagram.com/stories/quantcode_ai/4060502981531005187"
+    },
+    {
+      "id": "post-neujahr-ziele",
+      "order": 589,
+      "type": "image",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-26/post_neujahr_ziele.png"
+      ],
+      "caption": "4 realistische Depot-Ziele fürs neue Jahr 🎯\n\n1️⃣ Sparplan automatisieren, damit du nicht jeden Monat neu entscheiden musst\n2️⃣ Notgroschen prüfen, bevor du investierst\n3️⃣ Kosten checken: Gebühren und Fondskosten laufen jedes Jahr\n4️⃣ Ein Ziel mit Zeitraum aufschreiben, statt nur „mehr Rendite“ zu wollen\n\nWelches Ziel setzt du dir? 👇\n\n💾 Speichern für den Jahreswechsel\n📩 Schick es jemandem, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #anfänger #finanzbildung #investieren #sparplan #quantcodeai",
+      "not_before": "2026-12-29T09:45:00Z"
+    },
+    {
+      "id": "story-lexikon-marktorder",
+      "order": 590,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-26/lexikon_marktorder.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-29T12:05:00Z"
+    },
+    {
+      "id": "story-quiz-stoploss-frage",
+      "order": 591,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-26/quiz_stoploss_frage.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-29T15:15:00Z"
+    },
+    {
+      "id": "story-quiz-stoploss-loesung",
+      "order": 592,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-26/quiz_stoploss_loesung.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-29T18:20:00Z"
+    },
+    {
+      "id": "story-mythos-billig",
+      "order": 593,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-26/lexikon_mythos_billig.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-30T12:05:00Z"
+    },
+    {
+      "id": "story-lexikon-wkn",
+      "order": 594,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-26/lexikon_wkn.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-30T15:15:00Z"
+    },
+    {
+      "id": "story-quiz-spread-frage",
+      "order": 595,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-26/quiz_spread_frage.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-31T12:05:00Z"
+    },
+    {
+      "id": "story-quiz-spread-loesung",
+      "order": 596,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-26/quiz_spread_loesung.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-31T15:15:00Z"
+    },
+    {
+      "id": "story-mythos-risiko",
+      "order": 597,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-26/lexikon_mythos_risiko.png"
+      ],
+      "caption": "",
+      "not_before": "2027-01-01T12:05:00Z"
     }
   ]
 }
