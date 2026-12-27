@@ -8518,6 +8518,28 @@
       "posted_at": "2026-12-27T07:22:09+00:00",
       "media_id": "18097490300703190",
       "permalink": "https://www.instagram.com/stories/quantcode_ai/4061227984039789207"
+    },
+    {
+      "id": "post-boersen-regeln",
+      "order": 603,
+      "type": "image",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-27/post_vorsaetze_regeln.png"
+      ],
+      "caption": "4 Börsen-Regeln zum Aufschreiben ✍️\n\n1️⃣ Vor dem Kauf den Ausstieg festlegen – nicht erst danach\n2️⃣ Pro Idee nur einen kleinen Teil des Depots riskieren\n3️⃣ Nicht nach Tipps kaufen, die du nicht selbst nachvollziehen kannst\n4️⃣ Gebühren und Steuern mitrechnen, nicht nur den Kurs\n\nWelche Regel fehlt dir noch? 👇\n\n💾 Speichern\n📩 Schick es jemandem, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #anfänger #finanzbildung #investieren #risikomanagement #quantcodeai",
+      "not_before": "2026-12-30T09:45:00Z"
+    },
+    {
+      "id": "post-silvester-check",
+      "order": 604,
+      "type": "image",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-27/post_silvester_check.png"
+      ],
+      "caption": "3 Fragen, bevor du zum Jahreswechsel noch kaufst 🎆\n\n1️⃣ Habe ich einen Plan – oder nur ein Bauchgefühl wegen der Schlagzeile?\n2️⃣ Ist es Geld, das ich in den nächsten Jahren nicht brauche?\n3️⃣ Kaufe ich aus Angst, etwas zu verpassen (FOMO)?\n\n💾 Speichern für den Jahreswechsel\n📩 Schick es an jemanden, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #silvester #finanzbildung #investieren #fomo #quantcodeai",
+      "not_before": "2026-12-31T09:45:00Z"
     }
   ]
 }
