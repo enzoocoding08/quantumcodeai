@@ -8652,6 +8652,18 @@
       ],
       "caption": "Ein Trade auf einem Blatt – mit Rechenbeispiel 🧮\n\n1️⃣ Einstieg: 100 (Beispielzahl)\n2️⃣ Stop-Loss: 95 – maximal 5 Verlust pro Einheit\n3️⃣ Take-Profit: 110 – 10 Gewinn pro Einheit\n4️⃣ Verhältnis: 10 zu 5, also 2 zu 1\n\nAlle Zahlen sind ein Rechenbeispiel, keine Empfehlung.\n\n💾 Speichern für deine eigene Planung\n📩 Schick es an jemanden, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #risikomanagement #stoploss #finanzbildung #quantcodeai",
       "not_before": "2027-01-02T09:45:00Z"
+    },
+    {
+      "id": "story-trading-update-2026-12-28",
+      "order": 612,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2026-12-28/quantcode-ai-trading-update-2026-12-28.png"
+      ],
+      "caption": "",
+      "not_before": "2026-12-28T18:12:00Z",
+      "valid_until": "2026-12-28T23:00:00Z"
     }
   ]
 }

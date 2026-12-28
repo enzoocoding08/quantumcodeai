@@ -621,6 +621,7 @@
     "update_2026-12-24": "2026-12-24 (Donnerstag, Heiligabend): keine Trades, Konto flach, Equity 10933.52, kein Cool-off. BTC ca. 49200 (RSI ca. 68, am oberen Bollinger-Band): E1-Signale zeigen long, Einstieg aber extended und Feiertagshandel -> kein Trade. Gold/NVDA/TSLA ohne klares Setup.",
     "update_2026-12-25": "2026-12-25 (Freitag, Weihnachten, US-Boersen geschlossen): keine Trades, Konto flach, Equity 10933.52, kein Cool-off. BTC ca. 49300 seitwaerts, E1-Signale long aber extended/duenner Feiertagshandel/Wochenende -> kein Trade. Gold ohne klares Setup.",
     "update_2026-12-26": "2026-12-26 (Samstag): keine Trades, Konto flach, Equity 10933.52, kein Cool-off. BTC ca. 49600 seitwaerts, MACD-Histogramm leicht negativ (Signale nicht mehr konform), Wochenende -> kein Trade.",
-    "update_2026-12-27": "2026-12-27 (Sonntag): keine Trades, Konto flach, Equity 10933.52, kein Cool-off. BTC ca. 50100, MACD-Histogramm weiter leicht negativ (Signale nicht konform), Wochenende -> kein Trade."
+    "update_2026-12-27": "2026-12-27 (Sonntag): keine Trades, Konto flach, Equity 10933.52, kein Cool-off. BTC ca. 50100, MACD-Histogramm weiter leicht negativ (Signale nicht konform), Wochenende -> kein Trade.",
+    "update_2026-12-28": "2026-12-28 (Montag): keine Trades, Konto flach, Equity 10933.52, kein Cool-off. BTC ca. 48500 (MACD-Histogramm negativ, OBV steigt: Signale nicht konform), Gold ca. 3590 Short-Signale konform aber stark ausgedehnt (unter Bollinger, RSI 34) -> kein Trade. US-Aktien laut Investing.com/Al Jazeera schwaecher (Kuba-Angriff, Chip-Exportbeschraenkungen)."
   }
 }
