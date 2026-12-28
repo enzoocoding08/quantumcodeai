@@ -8111,23 +8111,29 @@
       "id": "story-lexikon-bollinger",
       "order": 572,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-23/lexikon_bollinger.png"
       ],
       "caption": "",
-      "not_before": "2026-12-28T12:05:00Z"
+      "not_before": "2026-12-28T12:05:00Z",
+      "posted_at": "2026-12-28T15:03:29+00:00",
+      "media_id": "17894996559622523",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4062184950384130797"
     },
     {
       "id": "story-lexikon-atr",
       "order": 573,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-23/lexikon_atr.png"
       ],
       "caption": "",
-      "not_before": "2026-12-28T15:15:00Z"
+      "not_before": "2026-12-28T15:15:00Z",
+      "posted_at": "2026-12-28T15:15:57+00:00",
+      "media_id": "17972237091227325",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4062191216145547427"
     },
     {
       "id": "story-trading-update-2026-12-23",
@@ -8624,6 +8630,28 @@
       "posted_at": "2026-12-28T07:21:35+00:00",
       "media_id": "18108935966030381",
       "permalink": "https://www.instagram.com/stories/quantcode_ai/4061952467151523805"
+    },
+    {
+      "id": "post-plan-einseiter",
+      "order": 610,
+      "type": "image",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-28/post_plan_einseiter.png"
+      ],
+      "caption": "Dein Depot-Plan auf einer Seite 📝\n\n1️⃣ Ziel: Wofür ist das Geld gedacht?\n2️⃣ Zeitraum: Wann brauchst du es frühestens?\n3️⃣ Betrag: Wie viel pro Monat – ohne dass es wehtut?\n4️⃣ Ausstiegsregel: Wann verkaufst du, und warum?\n5️⃣ Kontrolltermin: Einmal pro Quartal reinschauen, nicht täglich\n\nWelchen Punkt schreibst du zuerst auf? 👇\n\n💾 Speichern fürs neue Jahr\n📩 Schick es jemandem, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #neujahr #finanzbildung #investieren #sparplan #quantcodeai",
+      "not_before": "2027-01-01T09:45:00Z"
+    },
+    {
+      "id": "post-trade-blatt",
+      "order": 611,
+      "type": "image",
+      "status": "pending",
+      "files": [
+        "docs/content/queue/staged-2026-12-28/post_trade_blatt.png"
+      ],
+      "caption": "Ein Trade auf einem Blatt – mit Rechenbeispiel 🧮\n\n1️⃣ Einstieg: 100 (Beispielzahl)\n2️⃣ Stop-Loss: 95 – maximal 5 Verlust pro Einheit\n3️⃣ Take-Profit: 110 – 10 Gewinn pro Einheit\n4️⃣ Verhältnis: 10 zu 5, also 2 zu 1\n\nAlle Zahlen sind ein Rechenbeispiel, keine Empfehlung.\n\n💾 Speichern für deine eigene Planung\n📩 Schick es an jemanden, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #risikomanagement #stoploss #finanzbildung #quantcodeai",
+      "not_before": "2027-01-02T09:45:00Z"
     }
   ]
 }
