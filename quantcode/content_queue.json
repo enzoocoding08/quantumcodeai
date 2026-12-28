@@ -8657,13 +8657,16 @@
       "id": "story-trading-update-2026-12-28",
       "order": 612,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-28/quantcode-ai-trading-update-2026-12-28.png"
       ],
       "caption": "",
       "not_before": "2026-12-28T18:12:00Z",
-      "valid_until": "2026-12-28T23:00:00Z"
+      "valid_until": "2026-12-28T23:00:00Z",
+      "posted_at": "2026-12-28T18:12:29+00:00",
+      "media_id": "17922449145266081",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4062280084723459873"
     }
   ]
 }
