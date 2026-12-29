@@ -8411,7 +8411,9 @@
         "docs/content/queue/staged-2026-12-26/quiz_stoploss_loesung.png"
       ],
       "caption": "",
-      "not_before": "2026-12-29T18:20:00Z"
+      "not_before": "2026-12-29T18:20:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'An unexpected error has occurred. Please retry your request later.', 'type': 'OAuthException', 'is_transient': True, 'code': 2, 'fbtrace_id': 'Ady-2B3W01A-aftZApcwTOP'}"
     },
     {
       "id": "story-mythos-billig",
@@ -8741,13 +8743,16 @@
       "id": "story-trading-update-2026-12-29",
       "order": 617,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/daily/2026-12-29/quantcode-ai-trading-update-2026-12-29.png"
       ],
       "caption": "",
       "not_before": "2026-12-29T18:12:00Z",
-      "valid_until": "2026-12-29T23:00:00Z"
+      "valid_until": "2026-12-29T23:00:00Z",
+      "posted_at": "2026-12-29T18:12:24+00:00",
+      "media_id": "18070642547801409",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4063004808973766206"
     }
   ]
 }
