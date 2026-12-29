@@ -8378,23 +8378,29 @@
       "id": "story-lexikon-marktorder",
       "order": 590,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-26/lexikon_marktorder.png"
       ],
       "caption": "",
-      "not_before": "2026-12-29T12:05:00Z"
+      "not_before": "2026-12-29T12:05:00Z",
+      "posted_at": "2026-12-29T15:03:33+00:00",
+      "media_id": "18027424688973912",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4062909756154647182"
     },
     {
       "id": "story-quiz-stoploss-frage",
       "order": 591,
       "type": "story",
-      "status": "pending",
+      "status": "posted",
       "files": [
         "docs/content/queue/staged-2026-12-26/quiz_stoploss_frage.png"
       ],
       "caption": "",
-      "not_before": "2026-12-29T15:15:00Z"
+      "not_before": "2026-12-29T15:15:00Z",
+      "posted_at": "2026-12-29T15:15:46+00:00",
+      "media_id": "18087460322357081",
+      "permalink": "https://www.instagram.com/stories/quantcode_ai/4062915909735496856"
     },
     {
       "id": "story-quiz-stoploss-loesung",
