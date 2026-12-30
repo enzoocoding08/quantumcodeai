@@ -8428,8 +8428,8 @@
       ],
       "caption": "",
       "not_before": "2026-12-30T12:05:00Z",
-      "attempts": 1,
-      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Wednesday, 30-Dec-26 07:03:42 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'Ai5WNzfbuuiv8G5vaeaNhw5"
+      "attempts": 2,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Wednesday, 30-Dec-26 10:12:11 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A8B3RBXZlCpuJeaRcof-ojm"
     },
     {
       "id": "story-lexikon-wkn",
@@ -8440,7 +8440,9 @@
         "docs/content/queue/staged-2026-12-26/lexikon_wkn.png"
       ],
       "caption": "",
-      "not_before": "2026-12-30T15:15:00Z"
+      "not_before": "2026-12-30T15:15:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Wednesday, 30-Dec-26 10:12:14 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ANGMUH2uzVM-d65x3g3L1cH"
     },
     {
       "id": "story-quiz-spread-frage",
@@ -8904,7 +8906,9 @@
       ],
       "caption": "",
       "not_before": "2026-12-30T18:12:00Z",
-      "valid_until": "2026-12-30T23:00:00Z"
+      "valid_until": "2026-12-30T23:00:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Wednesday, 30-Dec-26 10:12:18 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ADIGig8Y7Pix-Z1PNm1z1P7"
     }
   ]
 }
