@@ -8454,8 +8454,8 @@
       ],
       "caption": "",
       "not_before": "2026-12-31T12:05:00Z",
-      "attempts": 1,
-      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 07:03:42 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AG-XXvigDYKm2PirYmgSnXL'"
+      "attempts": 2,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 10:12:15 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AQiaOHWUOzr_RcmwQN7sL8K'"
     },
     {
       "id": "story-quiz-spread-loesung",
@@ -8466,7 +8466,9 @@
         "docs/content/queue/staged-2026-12-26/quiz_spread_loesung.png"
       ],
       "caption": "",
-      "not_before": "2026-12-31T15:15:00Z"
+      "not_before": "2026-12-31T15:15:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 10:12:19 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A_xhzmae5sG2-NLMiO-Gq7s'"
     },
     {
       "id": "story-mythos-risiko",
@@ -8919,57 +8921,57 @@
       "id": "story-aapl-2026-12-31",
       "order": 630,
       "type": "story",
-      "status": "pending",
+      "status": "failed",
       "files": [
         "docs/content/daily/2026-12-31/aapl_2026-12-31.png"
       ],
       "caption": "",
       "not_before": "2026-12-31T07:20:00Z",
       "valid_until": "2026-12-31T21:00:00Z",
-      "attempts": 2,
-      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 07:03:27 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A0hXiJq8VfpWqUiPPrCiKkG'"
+      "attempts": 3,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 10:12:00 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'Aktn0o3ORSoIlQROq_b6nRy'"
     },
     {
       "id": "story-msft-2026-12-31",
       "order": 631,
       "type": "story",
-      "status": "pending",
+      "status": "failed",
       "files": [
         "docs/content/daily/2026-12-31/msft_2026-12-31.png"
       ],
       "caption": "",
       "not_before": "2026-12-31T07:20:00Z",
       "valid_until": "2026-12-31T21:00:00Z",
-      "attempts": 2,
-      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 07:03:31 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ADnYgkMSup2M0PY2DIW94Rb'"
+      "attempts": 3,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 10:12:04 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'Afjm-PmcrtBwicNBjRIl7b5'"
     },
     {
       "id": "story-nvda-2026-12-31",
       "order": 632,
       "type": "story",
-      "status": "pending",
+      "status": "failed",
       "files": [
         "docs/content/daily/2026-12-31/nvda_2026-12-31.png"
       ],
       "caption": "",
       "not_before": "2026-12-31T07:20:00Z",
       "valid_until": "2026-12-31T21:00:00Z",
-      "attempts": 2,
-      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 07:03:35 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AlgYWrA2sTrmYMp7jHR8zMs'"
+      "attempts": 3,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 10:12:07 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ABPT0e8g4Tv-bmxvP7EMDL3'"
     },
     {
       "id": "story-googl-2026-12-31",
       "order": 633,
       "type": "story",
-      "status": "pending",
+      "status": "failed",
       "files": [
         "docs/content/daily/2026-12-31/googl_2026-12-31.png"
       ],
       "caption": "",
       "not_before": "2026-12-31T07:20:00Z",
       "valid_until": "2026-12-31T21:00:00Z",
-      "attempts": 2,
-      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 07:03:39 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AkV-5awd25vCKn1QyxKwhY9'"
+      "attempts": 3,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 10:12:11 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A65vf9Eai5TV0Je7JcjiQv1'"
     },
     {
       "id": "story-trading-update-2026-12-31",
