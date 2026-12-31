@@ -8422,14 +8422,14 @@
       "id": "story-mythos-billig",
       "order": 593,
       "type": "story",
-      "status": "pending",
+      "status": "failed",
       "files": [
         "docs/content/queue/staged-2026-12-26/lexikon_mythos_billig.png"
       ],
       "caption": "",
       "not_before": "2026-12-30T12:05:00Z",
-      "attempts": 2,
-      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Wednesday, 30-Dec-26 10:12:11 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A8B3RBXZlCpuJeaRcof-ojm"
+      "attempts": 3,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 02:43:53 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'Aw1CGDFF7DbvIdn8x_zCSn9'"
     },
     {
       "id": "story-lexikon-wkn",
@@ -8441,8 +8441,8 @@
       ],
       "caption": "",
       "not_before": "2026-12-30T15:15:00Z",
-      "attempts": 1,
-      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Wednesday, 30-Dec-26 10:12:14 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ANGMUH2uzVM-d65x3g3L1cH"
+      "attempts": 2,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 02:43:57 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AAcuijHdVvhixZk6l0kvM3J'"
     },
     {
       "id": "story-quiz-spread-frage",
@@ -8562,8 +8562,8 @@
       ],
       "caption": "4 Börsen-Regeln zum Aufschreiben ✍️\n\n1️⃣ Vor dem Kauf den Ausstieg festlegen – nicht erst danach\n2️⃣ Pro Idee nur einen kleinen Teil des Depots riskieren\n3️⃣ Nicht nach Tipps kaufen, die du nicht selbst nachvollziehen kannst\n4️⃣ Gebühren und Steuern mitrechnen, nicht nur den Kurs\n\nWelche Regel fehlt dir noch? 👇\n\n💾 Speichern\n📩 Schick es jemandem, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #anfänger #finanzbildung #investieren #risikomanagement #quantcodeai",
       "not_before": "2026-12-30T09:45:00Z",
-      "attempts": 1,
-      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Wednesday, 30-Dec-26 02:44:06 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AnDetBCqprNAgT1Sd4kTPJy"
+      "attempts": 2,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 02:43:49 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AkZn3o15h78fw-soV1y-lND'"
     },
     {
       "id": "post-silvester-check",
@@ -8574,7 +8574,9 @@
         "docs/content/queue/staged-2026-12-27/post_silvester_check.png"
       ],
       "caption": "3 Fragen, bevor du zum Jahreswechsel noch kaufst 🎆\n\n1️⃣ Habe ich einen Plan – oder nur ein Bauchgefühl wegen der Schlagzeile?\n2️⃣ Ist es Geld, das ich in den nächsten Jahren nicht brauche?\n3️⃣ Kaufe ich aus Angst, etwas zu verpassen (FOMO)?\n\n💾 Speichern für den Jahreswechsel\n📩 Schick es an jemanden, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #silvester #finanzbildung #investieren #fomo #quantcodeai",
-      "not_before": "2026-12-31T09:45:00Z"
+      "not_before": "2026-12-31T09:45:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 02:44:16 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ADwd2uPNJRbP6dCA7_bS26K'"
     },
     {
       "id": "story-trading-update-2026-12-27",
@@ -8900,7 +8902,7 @@
       "id": "story-trading-update-2026-12-30",
       "order": 629,
       "type": "story",
-      "status": "pending",
+      "status": "skipped",
       "files": [
         "docs/content/daily/2026-12-30/quantcode-ai-trading-update-2026-12-30.png"
       ],
@@ -8908,7 +8910,8 @@
       "not_before": "2026-12-30T18:12:00Z",
       "valid_until": "2026-12-30T23:00:00Z",
       "attempts": 1,
-      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Wednesday, 30-Dec-26 10:12:18 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ADIGig8Y7Pix-Z1PNm1z1P7"
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Wednesday, 30-Dec-26 10:12:18 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ADIGig8Y7Pix-Z1PNm1z1P7",
+      "skip_reason": "stale (valid_until ueberschritten)"
     },
     {
       "id": "story-aapl-2026-12-31",
@@ -8920,7 +8923,9 @@
       ],
       "caption": "",
       "not_before": "2026-12-31T07:20:00Z",
-      "valid_until": "2026-12-31T21:00:00Z"
+      "valid_until": "2026-12-31T21:00:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 02:44:01 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AyjE6aJqgtFyRlNj9kfV8A2'"
     },
     {
       "id": "story-msft-2026-12-31",
@@ -8932,7 +8937,9 @@
       ],
       "caption": "",
       "not_before": "2026-12-31T07:20:00Z",
-      "valid_until": "2026-12-31T21:00:00Z"
+      "valid_until": "2026-12-31T21:00:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 02:44:05 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ASDBwlQIhTkwMzG_KY-9lmI'"
     },
     {
       "id": "story-nvda-2026-12-31",
@@ -8944,7 +8951,9 @@
       ],
       "caption": "",
       "not_before": "2026-12-31T07:20:00Z",
-      "valid_until": "2026-12-31T21:00:00Z"
+      "valid_until": "2026-12-31T21:00:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 02:44:09 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AsUzG61CbvimY0w6YXa3kwx'"
     },
     {
       "id": "story-googl-2026-12-31",
@@ -8956,7 +8965,9 @@
       ],
       "caption": "",
       "not_before": "2026-12-31T07:20:00Z",
-      "valid_until": "2026-12-31T21:00:00Z"
+      "valid_until": "2026-12-31T21:00:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Thursday, 31-Dec-26 02:44:13 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A4wLdJORtzpL-lroyFGjLFV'"
     }
   ]
 }
