@@ -8984,6 +8984,54 @@
       "caption": "",
       "not_before": "2026-12-31T18:12:00Z",
       "valid_until": "2026-12-31T23:00:00Z"
+    },
+    {
+      "id": "story-amzn-2027-01-01",
+      "order": 635,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2027-01-01/amzn_2027-01-01.png"
+      ],
+      "caption": "",
+      "not_before": "2027-01-01T07:20:00Z",
+      "valid_until": "2027-01-01T21:00:00Z"
+    },
+    {
+      "id": "story-meta-2027-01-01",
+      "order": 636,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2027-01-01/meta_2027-01-01.png"
+      ],
+      "caption": "",
+      "not_before": "2027-01-01T07:20:00Z",
+      "valid_until": "2027-01-01T21:00:00Z"
+    },
+    {
+      "id": "story-tsla-2027-01-01",
+      "order": 637,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2027-01-01/tsla_2027-01-01.png"
+      ],
+      "caption": "",
+      "not_before": "2027-01-01T07:20:00Z",
+      "valid_until": "2027-01-01T21:00:00Z"
+    },
+    {
+      "id": "story-adbe-2027-01-01",
+      "order": 638,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2027-01-01/adbe_2027-01-01.png"
+      ],
+      "caption": "",
+      "not_before": "2027-01-01T07:20:00Z",
+      "valid_until": "2027-01-01T21:00:00Z"
     }
   ]
 }
