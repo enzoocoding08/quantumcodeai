@@ -9057,6 +9057,54 @@
       "caption": "",
       "not_before": "2027-01-01T18:12:00Z",
       "valid_until": "2027-01-01T23:00:00Z"
+    },
+    {
+      "id": "story-nflx-2027-01-02",
+      "order": 640,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2027-01-02/nflx_2027-01-02.png"
+      ],
+      "caption": "",
+      "not_before": "2027-01-02T07:20:00Z",
+      "valid_until": "2027-01-02T21:00:00Z"
+    },
+    {
+      "id": "story-dis-2027-01-02",
+      "order": 641,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2027-01-02/dis_2027-01-02.png"
+      ],
+      "caption": "",
+      "not_before": "2027-01-02T07:20:00Z",
+      "valid_until": "2027-01-02T21:00:00Z"
+    },
+    {
+      "id": "story-crm-2027-01-02",
+      "order": 642,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2027-01-02/crm_2027-01-02.png"
+      ],
+      "caption": "",
+      "not_before": "2027-01-02T07:20:00Z",
+      "valid_until": "2027-01-02T21:00:00Z"
+    },
+    {
+      "id": "story-lly-2027-01-02",
+      "order": 643,
+      "type": "story",
+      "status": "pending",
+      "files": [
+        "docs/content/daily/2027-01-02/lly_2027-01-02.png"
+      ],
+      "caption": "",
+      "not_before": "2027-01-02T07:20:00Z",
+      "valid_until": "2027-01-02T21:00:00Z"
     }
   ]
 }
