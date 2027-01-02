@@ -8474,14 +8474,14 @@
       "id": "story-mythos-risiko",
       "order": 597,
       "type": "story",
-      "status": "pending",
+      "status": "failed",
       "files": [
         "docs/content/queue/staged-2026-12-26/lexikon_mythos_risiko.png"
       ],
       "caption": "",
       "not_before": "2027-01-01T12:05:00Z",
-      "attempts": 2,
-      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Friday, 01-Jan-27 10:08:31 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ALUtsK-IQhVQvOpgnCwru3k'}"
+      "attempts": 3,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Friday, 01-Jan-27 23:08:56 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'Aq-dQtpDx_AbHqWa9-e8I7i'}"
     },
     {
       "id": "story-trading-update-2026-12-26",
@@ -9050,13 +9050,14 @@
       "id": "story-trading-update-2027-01-01",
       "order": 639,
       "type": "story",
-      "status": "pending",
+      "status": "skipped",
       "files": [
         "docs/content/daily/2027-01-01/quantcode-ai-trading-update-2027-01-01.png"
       ],
       "caption": "",
       "not_before": "2027-01-01T18:12:00Z",
-      "valid_until": "2027-01-01T23:00:00Z"
+      "valid_until": "2027-01-01T23:00:00Z",
+      "skip_reason": "stale (valid_until ueberschritten)"
     },
     {
       "id": "story-nflx-2027-01-02",
