@@ -8575,14 +8575,14 @@
       "id": "post-silvester-check",
       "order": 604,
       "type": "image",
-      "status": "pending",
+      "status": "failed",
       "files": [
         "docs/content/queue/staged-2026-12-27/post_silvester_check.png"
       ],
       "caption": "3 Fragen, bevor du zum Jahreswechsel noch kaufst 🎆\n\n1️⃣ Habe ich einen Plan – oder nur ein Bauchgefühl wegen der Schlagzeile?\n2️⃣ Ist es Geld, das ich in den nächsten Jahren nicht brauche?\n3️⃣ Kaufe ich aus Angst, etwas zu verpassen (FOMO)?\n\n💾 Speichern für den Jahreswechsel\n📩 Schick es an jemanden, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #silvester #finanzbildung #investieren #fomo #quantcodeai",
       "not_before": "2026-12-31T09:45:00Z",
-      "attempts": 2,
-      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Friday, 01-Jan-27 02:43:51 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AyScyrfLxbA0Hl_DShrbwop'}"
+      "attempts": 3,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Saturday, 02-Jan-27 02:43:51 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AGwXrV7ElMYO3t0JT5ly-uv'"
     },
     {
       "id": "story-trading-update-2026-12-27",
@@ -8669,8 +8669,8 @@
       ],
       "caption": "Dein Depot-Plan auf einer Seite 📝\n\n1️⃣ Ziel: Wofür ist das Geld gedacht?\n2️⃣ Zeitraum: Wann brauchst du es frühestens?\n3️⃣ Betrag: Wie viel pro Monat – ohne dass es wehtut?\n4️⃣ Ausstiegsregel: Wann verkaufst du, und warum?\n5️⃣ Kontrolltermin: Einmal pro Quartal reinschauen, nicht täglich\n\nWelchen Punkt schreibst du zuerst auf? 👇\n\n💾 Speichern fürs neue Jahr\n📩 Schick es jemandem, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #neujahr #finanzbildung #investieren #sparplan #quantcodeai",
       "not_before": "2027-01-01T09:45:00Z",
-      "attempts": 1,
-      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Friday, 01-Jan-27 02:44:19 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A2_NTKqe3V_bdBFT7hFReLd'}"
+      "attempts": 2,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Saturday, 02-Jan-27 02:43:55 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AYwtj-_iRBN94K3n1usyjoe'"
     },
     {
       "id": "post-trade-blatt",
@@ -8681,7 +8681,9 @@
         "docs/content/queue/staged-2026-12-28/post_trade_blatt.png"
       ],
       "caption": "Ein Trade auf einem Blatt – mit Rechenbeispiel 🧮\n\n1️⃣ Einstieg: 100 (Beispielzahl)\n2️⃣ Stop-Loss: 95 – maximal 5 Verlust pro Einheit\n3️⃣ Take-Profit: 110 – 10 Gewinn pro Einheit\n4️⃣ Verhältnis: 10 zu 5, also 2 zu 1\n\nAlle Zahlen sind ein Rechenbeispiel, keine Empfehlung.\n\n💾 Speichern für deine eigene Planung\n📩 Schick es an jemanden, der gerade anfängt\n\nKein Anlagetipp. Bildung, kein echtes Geld im Spiel.\n\n#börse #risikomanagement #stoploss #finanzbildung #quantcodeai",
-      "not_before": "2027-01-02T09:45:00Z"
+      "not_before": "2027-01-02T09:45:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Saturday, 02-Jan-27 02:44:15 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ADtzxiPMrO3kDopkVla8gYS'"
     },
     {
       "id": "story-trading-update-2026-12-28",
@@ -9069,7 +9071,9 @@
       ],
       "caption": "",
       "not_before": "2027-01-02T07:20:00Z",
-      "valid_until": "2027-01-02T21:00:00Z"
+      "valid_until": "2027-01-02T21:00:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Saturday, 02-Jan-27 02:43:59 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A-y1dlP_A6Alx7vdQbGpXBo'"
     },
     {
       "id": "story-dis-2027-01-02",
@@ -9081,7 +9085,9 @@
       ],
       "caption": "",
       "not_before": "2027-01-02T07:20:00Z",
-      "valid_until": "2027-01-02T21:00:00Z"
+      "valid_until": "2027-01-02T21:00:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Saturday, 02-Jan-27 02:44:03 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'Al_h0X7VOfiMBNwLHAVDAk_'"
     },
     {
       "id": "story-crm-2027-01-02",
@@ -9093,7 +9099,9 @@
       ],
       "caption": "",
       "not_before": "2027-01-02T07:20:00Z",
-      "valid_until": "2027-01-02T21:00:00Z"
+      "valid_until": "2027-01-02T21:00:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Saturday, 02-Jan-27 02:44:07 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ADNn2lNrkp1BIED8hlLAbmN'"
     },
     {
       "id": "story-lly-2027-01-02",
@@ -9105,7 +9113,9 @@
       ],
       "caption": "",
       "not_before": "2027-01-02T07:20:00Z",
-      "valid_until": "2027-01-02T21:00:00Z"
+      "valid_until": "2027-01-02T21:00:00Z",
+      "attempts": 1,
+      "last_error": "Graph API Fehler bei 17841433858667446/media: {'message': 'Error validating access token: Session has expired on Tuesday, 29-Dec-26 17:15:08 PST. The current time is Saturday, 02-Jan-27 02:44:11 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AjLSf3wd6h95Vf2fpCAlYb5'"
     }
   ]
 }
